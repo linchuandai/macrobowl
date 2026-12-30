@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MacroBowl — Fast-Casual Nutrition Calculator</title>
+  <meta name="description" content="Interactive nutrition calculator for Chipotle, Sweetgreen, Just Salad, CAVA, Chopt, Subway, and DIG." />
+</head>
+<body data-brand="chipotle">
+  <!-- Top Brand & Navigation Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand-logo" aria-label="MacroBowl">
+        <span class="logo-mark" id="logoMark"></span>
+        <div class="logo-text">
+          <span class="logo-name">MacroBowl</span>
+          <span class="logo-sub">Nutrition Calculator</span>
+        </div>
+      </div>
+
+      <nav class="restaurant-tabs" id="restaurantTabs" role="tablist" aria-label="Select Restaurant"></nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-ghost btn-icon-only" id="btnToggleTheme" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span class="btn-icon" id="iconTheme"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="workspace">
+    <!-- Left Column: Interactive Meal Builder -->
+    <section class="builder-column" aria-label="Meal Builder">
+      <!-- Restaurant Banner / Meal Format Bar -->
+      <div class="builder-hero" id="builderHero">
+        <div class="hero-top">
+          <div class="hero-title-row">
+            <h1 class="hero-title" id="heroTitle">Chipotle</h1>
+            <span class="hero-source-wrap" id="heroSourceWrap"></span>
+          </div>
+          <p class="hero-subtitle" id="heroSubtitle">Build your burrito, bowl, salad, or tacos with real-time nutrition totals.</p>
+        </div>
+
+        <!-- Meal Format Picker -->
+        <div class="format-strip" id="formatStrip" role="radiogroup" aria-label="Meal format"></div>
+      </div>
+
+      <!-- Quick Signature Presets -->
+      <div class="presets-bar" id="presetsSection">
+        <div class="section-eyebrow">
+          <span id="presetsLabel">Quick-start presets</span>
+          <span class="eyebrow-hint">Click to load &amp; customize</span>
+        </div>
+        <div class="presets-scroll" id="presetsList"></div>
+      </div>
+
+      <!-- Controls: Search, Sort & Dietary Filters -->
+      <div class="filter-toolbar">
+        <div class="search-box">
+          <span class="search-icon" id="iconSearch"></span>
+          <input
+            type="search"
+            id="ingredientSearch"
+            placeholder="Search ingredients (press /)"
+            autocomplete="off"
+            aria-label="Search ingredients"
+          />
+        </div>
+        <select id="ingredientSort" class="sort-select" aria-label="Sort ingredients">
+          <option value="default">Sort: Default</option>
+          <option value="cal-asc">Lowest calories</option>
+          <option value="protein-desc">Highest protein</option>
+          <option value="eff-desc">Protein / 100 cal</option>
+          <option value="sodium-asc">Lowest sodium</option>
+          <option value="fiber-desc">Highest fiber</option>
+        </select>
+        <div class="dietary-filters" id="dietaryFilters" role="group" aria-label="Dietary filters"></div>
+      </div>
+
+      <!-- Category Jump Pills -->
+      <div class="category-jump" id="categoryJump" aria-label="Jump to category"></div>
+
+      <!-- Ingredient Categories Container -->
+      <div class="categories-container" id="categoriesContainer"></div>
+
+      <!-- Disclaimer & Official Source Link -->
+      <footer class="data-disclaimer" id="dataDisclaimer">
+        <div class="source-link-row" id="sourceLinkRow"></div>
+        <p id="disclaimerText"></p>
+      </footer>
+    </section>
+
+    <!-- Right Column: Sticky Live Nutrition Panel -->
+    <aside class="nutrition-column" id="nutritionColumn" aria-label="Nutrition Summary">
+      <div class="nutrition-card">
+        <div class="mobile-sheet-handle" id="mobileSheetClose" role="button" tabindex="0" aria-label="Close nutrition panel">
+          <span class="handle-bar"></span>
+        </div>
+
+        <!-- Top Calorie Readout + Macro Ring -->
+        <div class="nutrition-header">
+          <div class="calorie-block">
+            <span class="calorie-eyebrow" id="summaryMealName">Burrito Bowl</span>
+            <div class="calorie-value-row">
+              <span class="calorie-number" id="totalCalories">0</span>
+              <span class="calorie-unit">cal</span>
+            </div>
+            <span class="calorie-goal-note" id="calorieGoalNote">0% of 2,000 cal daily goal</span>
+          </div>
+          <div class="macro-ring-wrap" aria-hidden="true">
+            <svg class="macro-ring" viewBox="0 0 120 120" id="macroRingSvg">
+              <circle class="ring-track" cx="60" cy="60" r="46" />
+              <circle class="ring-seg ring-protein" cx="60" cy="60" r="46" id="ringProtein" />
+              <circle class="ring-seg ring-carbs" cx="60" cy="60" r="46" id="ringCarbs" />
+              <circle class="ring-seg ring-fat" cx="60" cy="60" r="46" id="ringFat" />
+            </svg>
+            <div class="ring-center">
+              <span class="ring-center-val" id="ringProteinRatio">0g</span>
+              <span class="ring-center-lbl">protein</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Macro Trio Pills -->
+        <div class="macro-trio" id="macroTrio">
+          <div class="macro-pill macro-protein">
+            <div class="macro-pill-top">
+              <span class="dot"></span>
+              <span class="macro-name">Protein</span>
+              <span class="macro-pct" id="pctProtein">0%</span>
+            </div>
+            <div class="macro-val"><span id="valProtein">0</span>g</div>
+            <div class="macro-bar"><span id="barProtein"></span></div>
+            <div class="macro-goal" id="goalProteinLabel">/ 150g</div>
+          </div>
+          <div class="macro-pill macro-carbs">
+            <div class="macro-pill-top">
+              <span class="dot"></span>
+              <span class="macro-name">Carbs</span>
+              <span class="macro-pct" id="pctCarbs">0%</span>
+            </div>
+            <div class="macro-val"><span id="valCarbs">0</span>g</div>
+            <div class="macro-bar"><span id="barCarbs"></span></div>
+            <div class="macro-goal" id="goalCarbsLabel">/ 220g</div>
+          </div>
+          <div class="macro-pill macro-fat">
+            <div class="macro-pill-top">
+              <span class="dot"></span>
+              <span class="macro-name">Fat</span>
+              <span class="macro-pct" id="pctFat">0%</span>
+            </div>
+            <div class="macro-val"><span id="valFat">0</span>g</div>
+            <div class="macro-bar"><span id="barFat"></span></div>
+            <div class="macro-goal" id="goalFatLabel">/ 65g</div>
+          </div>
+        </div>
+
+        <!-- Panel View Switcher -->
+        <div class="panel-tabs panel-tabs-4" role="tablist" aria-label="Nutrition detail view">
+          <button type="button" class="panel-tab active" data-tab="breakdown" role="tab" aria-selected="true">Meal (<span id="itemCountTab">0</span>)</button>
+          <button type="button" class="panel-tab" data-tab="label" role="tab" aria-selected="false">Label</button>
+          <button type="button" class="panel-tab" data-tab="impact" role="tab" aria-selected="false">Sources</button>
+          <button type="button" class="panel-tab" data-tab="swaps" role="tab" aria-selected="false">Swaps<span class="swap-dot hidden" id="swapDot"></span></button>
+        </div>
+
+        <!-- Tab 1: Active Ingredients Breakdown -->
+        <div class="panel-body" id="panelBreakdown"></div>
+
+        <!-- Tab 2: Classic FDA-style Nutrition Facts Label -->
+        <div class="panel-body hidden" id="panelLabel"></div>
+
+        <!-- Tab 3: Top Nutrient Contributors -->
+        <div class="panel-body hidden" id="panelImpact"></div>
+
+        <!-- Tab 4: Smart Macro Swaps -->
+        <div class="panel-body hidden" id="panelSwaps"></div>
+
+        <!-- Quick Secondary Metrics Strip -->
+        <div class="micro-strip">
+          <div class="micro-item">
+            <span class="micro-label">Fiber</span>
+            <span class="micro-value"><span id="valFiber">0</span>g</span>
+          </div>
+          <div class="micro-item">
+            <span class="micro-label">Sugar</span>
+            <span class="micro-value"><span id="valSugar">0</span>g</span>
+          </div>
+          <div class="micro-item">
+            <span class="micro-label">Sodium</span>
+            <span class="micro-value" id="valSodiumWrap"><span id="valSodium">0</span>mg</span>
+          </div>
+          <div class="micro-item">
+            <span class="micro-label">Pro / 100c</span>
+            <span class="micro-value"><span id="valEfficiency">0</span>g</span>
+          </div>
+        </div>
+
+        <!-- Panel Actions -->
+        <div class="panel-actions">
+          <button type="button" class="btn-primary" id="btnCopySummary">
+            Copy summary
+          </button>
+          <button type="button" class="btn-secondary" id="btnClearMealPanel">
+            Clear meal
+          </button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Mobile Sticky Bottom Summary Bar -->
+  <div class="mobile-summary-bar" id="mobileSummaryBar">
+    <div class="mobile-summary-info">
+      <div class="mobile-cal-line">
+        <strong id="mobileCal">0 cal</strong>
+        <span class="sep">&middot;</span>
+        <span id="mobileMacros">0g P &middot; 0g C &middot; 0g F</span>
+      </div>
+      <div class="mobile-item-count" id="mobileItemCount">Tap to view nutrition label</div>
+    </div>
+    <button type="button" class="btn-primary btn-compact" id="btnOpenMobileSheet">
+      Nutrition
+    </button>
+  </div>
+  <div class="mobile-backdrop" id="mobileBackdrop"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

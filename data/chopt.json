@@ -1,0 +1,210 @@
+{
+  "id": "chopt",
+  "name": "Chopt",
+  "color": "#3B7A2A",
+  "subtitle": "Craft custom chopped salads, warm bowls, and wraps with Chopt’s official Fall 2026 Nutrition & Allergen Guide.",
+  "source": {
+    "name": "Chopt Nutrition & Allergen Guide PDF",
+    "url": "https://assets.choptsalad.com/pdfs/web/chopt_nutrition_allergen_guide.pdf",
+    "allergensUrl": "https://www.choptsalad.com/nutrition-and-allergens",
+    "type": "Official PDF",
+    "updated": "Fall 2026",
+    "note": "Exact standard serving calories, macros, saturated fat, cholesterol, sodium, fiber, and sugars transcribed from Chopt’s Fall 2026 guide. Dressings are listed at standard 30g salad portion (use 0.5× or ~0.75× for lighter bowl portions)."
+  },
+  "disclaimer": "Source: Chopt Fall 2026 Nutrition & Allergen Guide PDF.",
+  "formats": [
+    { "id": "salad", "name": "Chopped Salad", "note": "Greens + choppings", "autoItems": {}, "hiddenCategories": ["wraps"] },
+    { "id": "warm-bowl", "name": "Warm Bowl", "note": "Grains + greens", "autoItems": {}, "hiddenCategories": ["wraps"] },
+    { "id": "wrap", "name": "Whole Wheat Wrap", "note": "+Tortilla (290 cal)", "autoItems": { "cp-wheat-wrap": 1 } },
+    { "id": "protein-wrap", "name": "Protein Wrap", "note": "+Wrap (170 cal, 33g fiber)", "autoItems": { "cp-protein-wrap": 1 } }
+  ],
+  "presets": [
+    {
+      "id": "cp-kale-caesar",
+      "name": "Kale Caesar w/ Chicken",
+      "tag": "Classic",
+      "desc": "Kale, romaine, grilled chicken, aged parmesan, parmesan crisps, creamy caesar.",
+      "format": "salad",
+      "items": {
+        "cp-kale": 0.5,
+        "cp-romaine": 0.5,
+        "cp-grilled-chicken": 1,
+        "cp-parmesan": 1,
+        "cp-parm-crisps": 1,
+        "cp-creamy-caesar": 1
+      }
+    },
+    {
+      "id": "cp-mex-caesar",
+      "name": "Mexican Caesar w/ Chicken",
+      "tag": "Popular",
+      "desc": "Romaine, grilled chicken, cotija, tortilla chips, jalapeños, Mexican caesar.",
+      "format": "salad",
+      "items": {
+        "cp-romaine": 1,
+        "cp-grilled-chicken": 1,
+        "cp-cotija": 1,
+        "cp-tortilla-chips": 1,
+        "cp-jalapeno": 1,
+        "cp-mex-caesar": 1
+      }
+    },
+    {
+      "id": "cp-salmon-bowl",
+      "name": "Salmon Avocado Bowl",
+      "tag": "High Protein",
+      "desc": "Cauliflower rice, brown rice (0.5×), Norwegian salmon, avocado, cucumber, pickled onions, lemon tahini.",
+      "format": "warm-bowl",
+      "items": {
+        "cp-cauli-rice": 1,
+        "cp-brown-rice": 0.5,
+        "cp-salmon": 1,
+        "cp-avocado": 1,
+        "cp-cucumber": 1,
+        "cp-pickled-onion": 1,
+        "cp-lemon-tahini": 1
+      }
+    },
+    {
+      "id": "cp-vegan-crunch",
+      "name": "Hummus & Falafel Bowl",
+      "tag": "Vegan",
+      "desc": "Chopt blend, chickpea falafel, hummus, tomatoes, cucumbers, olives, red bell peppers, balsamic vinaigrette.",
+      "format": "salad",
+      "items": {
+        "cp-chopt-blend": 1,
+        "cp-falafel": 1,
+        "cp-hummus": 1,
+        "cp-tomato": 1,
+        "cp-cucumber": 1,
+        "cp-olives": 1,
+        "cp-bell-pepper": 1,
+        "cp-balsamic-vin": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "wraps",
+      "name": "Wraps & Bread",
+      "hint": "Choose 1 · Auto-added when choosing a Wrap format",
+      "selectionMode": "single",
+      "items": [
+        { "id": "cp-wheat-wrap", "name": "Mission Whole Wheat Tortilla", "serving": "1 wrap", "cal": 290, "protein": 9, "carbs": 50, "fat": 6, "satFat": 2, "cholesterol": 0, "sodium": 510, "fiber": 5, "sugar": 3, "tags": ["v", "vg", "df"] },
+        { "id": "cp-protein-wrap", "name": "Protein Wrap", "serving": "1 wrap", "cal": 170, "protein": 15, "carbs": 36, "fat": 11, "satFat": 1, "cholesterol": 0, "sodium": 640, "fiber": 33, "sugar": 0, "tags": ["v", "vg", "df"] },
+        { "id": "cp-ciabatta", "name": "Orwashers Ciabatta Roll", "serving": "1 roll", "cal": 260, "protein": 10, "carbs": 47, "fat": 4, "satFat": 0.5, "cholesterol": 0, "sodium": 680, "fiber": 4, "sugar": 0.5, "tags": ["v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "greens",
+      "name": "Greens",
+      "hint": "Use 0.5× to mix two greens",
+      "items": [
+        { "id": "cp-chopt-blend", "name": "Chopt Blend", "serving": "1 portion", "cal": 70, "protein": 6, "carbs": 13, "fat": 1.5, "satFat": 0, "cholesterol": 0, "sodium": 95, "fiber": 6, "sugar": 5, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-romaine", "name": "Romaine", "serving": "1 portion", "cal": 45, "protein": 3, "carbs": 8, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 20, "fiber": 5, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-kale", "name": "Kale", "serving": "1 portion", "cal": 90, "protein": 6, "carbs": 12, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 60, "fiber": 6, "sugar": 6, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-arugula", "name": "Arugula", "serving": "1 portion", "cal": 30, "protein": 6, "carbs": 6, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 60, "fiber": 0, "sugar": 6, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-spinach", "name": "Spinach", "serving": "1 portion", "cal": 25, "protein": 3, "carbs": 4, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 84, "fiber": 3, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-cabbage-cilantro", "name": "Cabbage & Cilantro Blend", "serving": "1 portion", "cal": 70, "protein": 4, "carbs": 17, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 70, "fiber": 7, "sugar": 8, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "grains",
+      "name": "Grains & Beans",
+      "hint": "Bases for warm bowls or fiber boosts",
+      "items": [
+        { "id": "cp-brown-rice", "name": "Brown Rice", "serving": "1 portion", "cal": 240, "protein": 5, "carbs": 48, "fat": 2, "satFat": 0, "cholesterol": 0, "sodium": 900, "fiber": 3, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-cauli-rice", "name": "Cauliflower Rice", "serving": "1 portion", "cal": 40, "protein": 3, "carbs": 7, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 25, "fiber": 4, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-black-beans", "name": "Black Beans", "serving": "1 portion", "cal": 70, "protein": 5, "carbs": 14, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 5, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-chickpeas", "name": "Chickpeas", "serving": "1 portion", "cal": 40, "protein": 2, "carbs": 7, "fat": 0.5, "satFat": 0, "cholesterol": 0, "sodium": 60, "fiber": 2, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-hummus", "name": "Hummus", "serving": "1 portion", "cal": 150, "protein": 3, "carbs": 8, "fat": 12, "satFat": 2, "cholesterol": 0, "sodium": 208, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "proteins",
+      "name": "The Goods (Proteins & Avocado)",
+      "hint": "Grilled Chicken gives 25g protein for 130 cal",
+      "items": [
+        { "id": "cp-grilled-chicken", "name": "Grilled / Roasted Chicken Breast", "serving": "1 portion", "cal": 130, "protein": 25, "carbs": 0, "fat": 3, "satFat": 1, "cholesterol": 63, "sodium": 305, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-chicken-thigh", "name": "Warm Roasted Chicken Thigh", "serving": "1 portion", "cal": 145, "protein": 15, "carbs": 1, "fat": 9, "satFat": 2, "cholesterol": 78, "sodium": 305, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-chicken-tinga", "name": "Braised Chicken Tinga", "serving": "1 portion", "cal": 100, "protein": 15, "carbs": 3, "fat": 3, "satFat": 1, "cholesterol": 70, "sodium": 310, "fiber": 0, "sugar": 2, "tags": ["gf", "df", "spicy"] },
+        { "id": "cp-panko-chicken", "name": "Panko Fried Chicken", "serving": "1 portion", "cal": 190, "protein": 23, "carbs": 15, "fat": 3.5, "satFat": 1, "cholesterol": 75, "sodium": 250, "fiber": 0, "sugar": 1, "tags": ["df"] },
+        { "id": "cp-turkey", "name": "Roasted Turkey", "serving": "1 portion", "cal": 110, "protein": 23, "carbs": 0, "fat": 1.5, "satFat": 0, "cholesterol": 55, "sodium": 380, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-steak", "name": "Seared Steak", "serving": "1 portion", "cal": 140, "protein": 19, "carbs": 0, "fat": 6, "satFat": 0, "cholesterol": 30, "sodium": 410, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-salmon", "name": "Norwegian Salmon", "serving": "1 portion", "cal": 220, "protein": 21, "carbs": 0, "fat": 14, "satFat": 3, "cholesterol": 60, "sodium": 470, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-shrimp", "name": "Shrimp", "serving": "1 portion", "cal": 80, "protein": 15, "carbs": 1, "fat": 1, "satFat": 0, "cholesterol": 135, "sodium": 610, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-bacon", "name": "All-Natural Smoked Bacon", "serving": "1 portion", "cal": 125, "protein": 15, "carbs": 0, "fat": 8, "satFat": 3, "cholesterol": 25, "sodium": 1100, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cp-tofu", "name": "Roasted Tofu", "serving": "1 portion", "cal": 60, "protein": 5, "carbs": 1, "fat": 5, "satFat": 1, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-falafel", "name": "Chickpea Falafel", "serving": "1 portion", "cal": 140, "protein": 6, "carbs": 20, "fat": 4.5, "satFat": 0, "cholesterol": 0, "sodium": 510, "fiber": 5, "sugar": 3, "tags": ["v", "vg", "df"] },
+        { "id": "cp-avocado", "name": "Avocado (Half)", "serving": "1/2 avocado", "cal": 80, "protein": 1, "carbs": 4.5, "fat": 7.5, "satFat": 1, "cholesterol": 0, "sodium": 2.5, "fiber": 3.5, "sugar": 0.5, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "choppings",
+      "name": "Core Choppings & Crunch",
+      "hint": "Veggies, roasted sides & crunchy finishes",
+      "items": [
+        { "id": "cp-tomato", "name": "Grape Tomatoes", "serving": "1 portion", "cal": 10, "protein": 1, "carbs": 2, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-cucumber", "name": "English Cucumber", "serving": "1 portion", "cal": 10, "protein": 0, "carbs": 2, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-bell-pepper", "name": "Red Bell Peppers", "serving": "1 portion", "cal": 10, "protein": 0, "carbs": 3, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 1, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-jalapeno", "name": "Jalapeño Peppers", "serving": "1 portion", "cal": 10, "protein": 0, "carbs": 2, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 1, "sugar": 1, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "cp-pickled-onion", "name": "Pickled Red Onions", "serving": "1 portion", "cal": 15, "protein": 0, "carbs": 3, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 230, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-carrots", "name": "Carrots", "serving": "1 portion", "cal": 20, "protein": 0, "carbs": 5, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 35, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-apples", "name": "Seasonal Apples", "serving": "1 portion", "cal": 25, "protein": 0, "carbs": 7, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 1, "sugar": 5, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-beets", "name": "Purple Beets", "serving": "1 portion", "cal": 30, "protein": 1, "carbs": 7, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 25, "fiber": 2, "sugar": 5, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-corn", "name": "Corn", "serving": "1 portion", "cal": 45, "protein": 1, "carbs": 10, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 1, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-mama-lils", "name": "Mama Lil's Spicy Peppers", "serving": "1 portion", "cal": 50, "protein": 1, "carbs": 6, "fat": 3.5, "satFat": 0, "cholesterol": 0, "sodium": 190, "fiber": 1, "sugar": 3, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "cp-edamame", "name": "Edamame", "serving": "1 portion", "cal": 60, "protein": 6, "carbs": 4, "fat": 2.5, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 3, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-broccoli", "name": "Roasted Broccoli", "serving": "1 portion", "cal": 70, "protein": 2, "carbs": 7, "fat": 4, "satFat": 0.5, "cholesterol": 0, "sodium": 530, "fiber": 3, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-olives", "name": "Simpli Olives", "serving": "1 portion", "cal": 90, "protein": 0, "carbs": 2, "fat": 9, "satFat": 1, "cholesterol": 0, "sodium": 480, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-sweet-potato", "name": "Roasted Sweet Potatoes", "serving": "1 portion", "cal": 130, "protein": 2, "carbs": 20, "fat": 5, "satFat": 0, "cholesterol": 0, "sodium": 270, "fiber": 3, "sugar": 6, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-almonds", "name": "Roasted Almonds", "serving": "1 portion", "cal": 80, "protein": 3, "carbs": 3, "fat": 7, "satFat": 1, "cholesterol": 0, "sodium": 0, "fiber": 2, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-parm-crisps", "name": "Parmesan Crisps", "serving": "1 portion", "cal": 90, "protein": 6, "carbs": 4, "fat": 5, "satFat": 3.5, "cholesterol": 20, "sodium": 150, "fiber": 1, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cp-tortilla-chips", "name": "Tortilla Chips", "serving": "1 portion", "cal": 110, "protein": 2, "carbs": 14, "fat": 5, "satFat": 1, "cholesterol": 0, "sodium": 55, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-croutons", "name": "Artisan Croutons", "serving": "1 portion", "cal": 110, "protein": 2, "carbs": 13, "fat": 5, "satFat": 0, "cholesterol": 0, "sodium": 135, "fiber": 1, "sugar": 0, "tags": ["v", "vg", "df"] },
+        { "id": "cp-pita-chips", "name": "Pita Chips", "serving": "1 portion", "cal": 130, "protein": 3, "carbs": 19, "fat": 5, "satFat": 0.5, "cholesterol": 0, "sodium": 270, "fiber": 1, "sugar": 1, "tags": ["v", "vg", "df"] },
+        { "id": "cp-wontons", "name": "Crispy Wontons", "serving": "1 portion", "cal": 70, "protein": 2, "carbs": 8, "fat": 4, "satFat": 0, "cholesterol": 0, "sodium": 10, "fiber": 0, "sugar": 0, "tags": ["v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese & Eggs",
+      "hint": "All cheeses are gluten-free & vegetarian",
+      "items": [
+        { "id": "cp-egg-whites", "name": "Cage-Free Egg Whites", "serving": "1 portion", "cal": 30, "protein": 7, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 105, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "df"] },
+        { "id": "cp-egg", "name": "Cage-Free Egg", "serving": "1 portion", "cal": 110, "protein": 9, "carbs": 1, "fat": 8, "satFat": 2.5, "cholesterol": 265, "sodium": 90, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "df"] },
+        { "id": "cp-feta", "name": "Feta", "serving": "1 portion", "cal": 70, "protein": 4, "carbs": 1, "fat": 6, "satFat": 4, "cholesterol": 25, "sodium": 260, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "cp-blue-cheese", "name": "Blue Cheese", "serving": "1 portion", "cal": 100, "protein": 6, "carbs": 1, "fat": 8, "satFat": 5, "cholesterol": 20, "sodium": 320, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cp-cotija", "name": "Cotija Cheese", "serving": "1 portion", "cal": 100, "protein": 6, "carbs": 1, "fat": 9, "satFat": 5, "cholesterol": 30, "sodium": 400, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cp-goat-cheese", "name": "Goat Cheese", "serving": "1 portion", "cal": 115, "protein": 6, "carbs": 4, "fat": 8, "satFat": 6, "cholesterol": 31, "sodium": 106, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cp-parmesan", "name": "Aged Parmesan", "serving": "1 portion", "cal": 120, "protein": 8, "carbs": 4, "fat": 8, "satFat": 5, "cholesterol": 25, "sodium": 510, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cp-pepperjack", "name": "Pepperjack", "serving": "1 portion", "cal": 250, "protein": 16, "carbs": 2, "fat": 20, "satFat": 13, "cholesterol": 65, "sodium": 380, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] }
+      ]
+    },
+    {
+      "id": "dressings",
+      "name": "Housemade Dressings (30g Salad Portion)",
+      "hint": "Yogurt Dill is just 20 cal",
+      "items": [
+        { "id": "cp-lemon", "name": "Fresh Squeezed Lemon", "serving": "30g", "cal": 5, "protein": 0, "carbs": 2, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-red-wine-vin", "name": "Red Wine Vinegar", "serving": "30g", "cal": 5, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-yogurt-dill", "name": "Yogurt Dill", "serving": "30g", "cal": 20, "protein": 2, "carbs": 1, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 630, "fiber": 0, "sugar": 0.5, "tags": ["gf", "v"] },
+        { "id": "cp-balsamic-vinegar", "name": "Balsamic Vinegar", "serving": "30g", "cal": 25, "protein": 0, "carbs": 5, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 5, "fiber": 0, "sugar": 4, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-honey-dijon", "name": "Honey Dijon", "serving": "30g", "cal": 40, "protein": 1, "carbs": 4, "fat": 2, "satFat": 1, "cholesterol": 5, "sodium": 210, "fiber": 0, "sugar": 3, "tags": ["gf", "v", "df"] },
+        { "id": "cp-miso-carrot", "name": "Miso Carrot", "serving": "30g", "cal": 70, "protein": 1, "carbs": 4, "fat": 6, "satFat": 0, "cholesterol": 0, "sodium": 320, "fiber": 0, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-mex-goddess", "name": "Mexican Goddess", "serving": "30g", "cal": 90, "protein": 0, "carbs": 2, "fat": 9, "satFat": 1, "cholesterol": 0, "sodium": 30, "fiber": 1, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-lemon-tahini", "name": "Lemon Tahini", "serving": "30g", "cal": 90, "protein": 2, "carbs": 3, "fat": 8, "satFat": 1, "cholesterol": 0, "sodium": 190, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-creamy-sesame", "name": "Creamy Sesame", "serving": "30g", "cal": 120, "protein": 0, "carbs": 3, "fat": 12, "satFat": 1, "cholesterol": 10, "sodium": 320, "fiber": 0, "sugar": 3, "tags": ["v", "df"] },
+        { "id": "cp-chopt-vin", "name": "Chopt Vinaigrette", "serving": "30g", "cal": 130, "protein": 0, "carbs": 1, "fat": 15, "satFat": 1.5, "cholesterol": 0, "sodium": 350, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-chipotle-vin", "name": "Sweet & Smoky Chipotle Vinaigrette", "serving": "30g", "cal": 130, "protein": 0, "carbs": 4, "fat": 12, "satFat": 1, "cholesterol": 0, "sodium": 220, "fiber": 0, "sugar": 3, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "cp-chipotle-ranch", "name": "Chipotle Ranch", "serving": "30g", "cal": 135, "protein": 0.5, "carbs": 3, "fat": 13, "satFat": 1, "cholesterol": 7.5, "sodium": 200, "fiber": 0, "sugar": 2, "tags": ["gf", "v", "spicy"] },
+        { "id": "cp-balsamic-vin", "name": "Balsamic Vinaigrette", "serving": "30g", "cal": 140, "protein": 0, "carbs": 3, "fat": 14, "satFat": 1, "cholesterol": 0, "sodium": 160, "fiber": 0, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cp-ranch", "name": "Buttermilk Ranch", "serving": "30g", "cal": 140, "protein": 1, "carbs": 2, "fat": 14, "satFat": 1, "cholesterol": 15, "sodium": 180, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "cp-fiery-feta", "name": "Fiery Feta", "serving": "30g", "cal": 140, "protein": 1, "carbs": 1, "fat": 15, "satFat": 3, "cholesterol": 10, "sodium": 220, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "spicy"] },
+        { "id": "cp-creamy-caesar", "name": "Creamy Caesar", "serving": "30g", "cal": 150, "protein": 1, "carbs": 1, "fat": 15, "satFat": 1.5, "cholesterol": 20, "sodium": 210, "fiber": 0, "sugar": 1, "tags": ["gf"] },
+        { "id": "cp-mex-caesar", "name": "Mexican Caesar", "serving": "30g", "cal": 170, "protein": 1, "carbs": 1, "fat": 18, "satFat": 2, "cholesterol": 15, "sodium": 200, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cp-evoo", "name": "Extra Virgin Olive Oil", "serving": "30g", "cal": 240, "protein": 0, "carbs": 0, "fat": 27, "satFat": 4, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "cava",
+  "name": "CAVA",
+  "color": "#C24D2C",
+  "subtitle": "Build Mediterranean greens + grains bowls, salads, and stuffed pitas using CAVA’s official 2026 standard Nutrition & Allergen Guide PDF.",
+  "source": {
+    "name": "CAVA Nutrition & Allergen Guide PDF",
+    "url": "https://assets.ctfassets.net/kugm9fp9ib18/Ki4gri5pvT2rtPcjBQPjR/5c435502ed8a9c07d54e8eb8af7ce1cf/KT5_26_AN_STND_RECAN11148_DIGITAL.pdf",
+    "allergensUrl": "https://cava.com/nutrition",
+    "type": "Official PDF",
+    "updated": "2026 Standard Menu",
+    "note": "Exact individual restaurant serving values transcribed directly from CAVA’s standard Nutrition & Allergen Guide (includes Black Lentils, Braised Lamb, Glazed Salmon, and Quarter Pita)."
+  },
+  "disclaimer": "Source: CAVA Official Standard Restaurant Nutrition & Allergen Guide PDF.",
+  "formats": [
+    { "id": "greens-grains", "name": "Greens + Grains", "note": "Half & half base", "autoItems": {} },
+    { "id": "grain-bowl", "name": "Grain Bowl", "note": "Hearty grains base", "autoItems": {} },
+    { "id": "salad", "name": "Salad", "note": "All greens base", "autoItems": {} },
+    { "id": "pita", "name": "Pita", "note": "+Whole pita (320 cal)", "autoItems": { "cv-pita": 1 } }
+  ],
+  "presets": [
+    {
+      "id": "cv-harissa-chicken",
+      "name": "Harissa Honey Chicken",
+      "tag": "Popular",
+      "desc": "Half Super Greens & Saffron rice, harissa honey chicken, crazy feta, hummus, corn, feta, tomato+cuc, yogurt dill.",
+      "format": "greens-grains",
+      "items": {
+        "cv-supergreens": 0.5,
+        "cv-saffron-rice": 0.5,
+        "cv-harissa-chicken": 1,
+        "cv-crazy-feta": 1,
+        "cv-hummus": 1,
+        "cv-corn": 1,
+        "cv-feta": 1,
+        "cv-tomato-cuc": 1,
+        "cv-yogurt-dill": 1
+      }
+    },
+    {
+      "id": "cv-lean-steak",
+      "name": "Lean Steak SuperGreens",
+      "tag": "Under 450 cal",
+      "desc": "Super Greens, grilled steak, tzatziki, red pepper hummus, tomato+cuc, pickled onions, fiery broccoli, lemon herb tahini.",
+      "format": "salad",
+      "items": {
+        "cv-supergreens": 1,
+        "cv-steak": 1,
+        "cv-tzatziki": 1,
+        "cv-rp-hummus": 1,
+        "cv-tomato-cuc": 1,
+        "cv-pickled-onion": 1,
+        "cv-fiery-broccoli": 1,
+        "cv-lemon-tahini": 1
+      }
+    },
+    {
+      "id": "cv-lentil-lamb",
+      "name": "Lentils & Braised Lamb",
+      "tag": "High Protein",
+      "desc": "Black lentils, braised lamb, tzatziki, hummus, crumbled feta, tomato+cuc, pickled onions, yogurt dill.",
+      "format": "grain-bowl",
+      "items": {
+        "cv-lentils": 1,
+        "cv-lamb": 1,
+        "cv-tzatziki": 1,
+        "cv-hummus": 1,
+        "cv-feta": 1,
+        "cv-tomato-cuc": 1,
+        "cv-pickled-onion": 1,
+        "cv-yogurt-dill": 1
+      }
+    },
+    {
+      "id": "cv-falafel-pita",
+      "name": "Falafel & Hummus Pita",
+      "tag": "Vegan",
+      "desc": "Whole pita, falafel, hummus, roasted eggplant, tomato+cuc, pickled onions, skhug.",
+      "format": "pita",
+      "items": {
+        "cv-pita": 1,
+        "cv-falafel": 1,
+        "cv-hummus": 1,
+        "cv-eggplant": 1,
+        "cv-tomato-cuc": 1,
+        "cv-pickled-onion": 1,
+        "cv-skhug": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "pita",
+      "name": "Pita Bread",
+      "hint": "Whole Pita auto-added for Pita format",
+      "items": [
+        { "id": "cv-pita", "name": "Whole Pita", "serving": "1 pita", "cal": 320, "protein": 13, "carbs": 54, "fat": 6, "satFat": 1, "cholesterol": 0, "sodium": 700, "fiber": 6, "sugar": 3, "tags": ["v", "vg", "df"] },
+        { "id": "cv-quarter-pita", "name": "Side Quarter Pita", "serving": "1/4 pita", "cal": 80, "protein": 3, "carbs": 14, "fat": 1.5, "satFat": 0, "cholesterol": 0, "sodium": 180, "fiber": 2, "sugar": 1, "tags": ["v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "bases",
+      "name": "Bases (Greens & Grains)",
+      "hint": "Use 0.5× on two bases for a half-and-half bowl",
+      "items": [
+        { "id": "cv-supergreens", "name": "Super Greens", "serving": "1 base", "cal": 35, "protein": 3, "carbs": 6, "fat": 0.5, "satFat": 0, "cholesterol": 0, "sodium": 35, "fiber": 4, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-power-greens", "name": "Power Greens", "serving": "1 base", "cal": 30, "protein": 2, "carbs": 4, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 35, "fiber": 2, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-romaine", "name": "Romaine", "serving": "1 base", "cal": 20, "protein": 1, "carbs": 4, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 10, "fiber": 3, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-arugula", "name": "Arugula", "serving": "1 base", "cal": 20, "protein": 2, "carbs": 3, "fat": 0.5, "satFat": 0, "cholesterol": 0, "sodium": 25, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-spinach", "name": "Baby Spinach", "serving": "1 base", "cal": 20, "protein": 3, "carbs": 3, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 70, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-lentils", "name": "Black Lentils", "serving": "1 base", "cal": 270, "protein": 18, "carbs": 37, "fat": 7, "satFat": 1, "cholesterol": 0, "sodium": 520, "fiber": 15, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-saffron-rice", "name": "Saffron Basmati Rice", "serving": "1 base", "cal": 290, "protein": 5, "carbs": 54, "fat": 7, "satFat": 1, "cholesterol": 0, "sodium": 770, "fiber": 2, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-brown-rice", "name": "Brown Rice", "serving": "1 base", "cal": 310, "protein": 7, "carbs": 48, "fat": 10, "satFat": 2, "cholesterol": 0, "sodium": 770, "fiber": 5, "sugar": 2, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "mains",
+      "name": "Mains (Proteins)",
+      "hint": "Pick 0.5× on two mains to split proteins",
+      "items": [
+        { "id": "cv-steak", "name": "Grilled Steak", "serving": "1 serving", "cal": 170, "protein": 23, "carbs": 1, "fat": 9, "satFat": 3, "cholesterol": 85, "sodium": 280, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cv-lamb", "name": "Braised Lamb", "serving": "1 serving", "cal": 210, "protein": 24, "carbs": 2, "fat": 12, "satFat": 6, "cholesterol": 65, "sodium": 450, "fiber": 1, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cv-chicken", "name": "Grilled Chicken", "serving": "1 serving", "cal": 250, "protein": 28, "carbs": 3, "fat": 13, "satFat": 3, "cholesterol": 150, "sodium": 670, "fiber": 1, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "cv-harissa-chicken", "name": "Harissa Honey Chicken", "serving": "1 serving", "cal": 260, "protein": 26, "carbs": 7, "fat": 14, "satFat": 3, "cholesterol": 135, "sodium": 670, "fiber": 2, "sugar": 3, "tags": ["gf", "df", "spicy"] },
+        { "id": "cv-meatballs", "name": "Spicy Lamb Meatballs", "serving": "1 serving", "cal": 300, "protein": 24, "carbs": 3, "fat": 21, "satFat": 8, "cholesterol": 90, "sodium": 680, "fiber": 1, "sugar": 1, "tags": ["df", "spicy"] },
+        { "id": "cv-salmon", "name": "Glazed Salmon", "serving": "1 serving", "cal": 320, "protein": 23, "carbs": 5, "fat": 23, "satFat": 3.5, "cholesterol": 90, "sodium": 630, "fiber": 0, "sugar": 5, "tags": ["gf", "df"] },
+        { "id": "cv-falafel", "name": "Falafel", "serving": "1 serving", "cal": 350, "protein": 6, "carbs": 24, "fat": 26, "satFat": 2, "cholesterol": 0, "sodium": 810, "fiber": 5, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-roasted-veg", "name": "Roasted Vegetables", "serving": "1 serving", "cal": 100, "protein": 3, "carbs": 14, "fat": 4.5, "satFat": 0.5, "cholesterol": 0, "sodium": 600, "fiber": 5, "sugar": 5, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "dips",
+      "name": "Dips & Spreads",
+      "hint": "Up to 3 dips included in a standard CAVA bowl",
+      "items": [
+        { "id": "cv-tzatziki", "name": "Tzatziki", "serving": "1 scoop", "cal": 30, "protein": 2, "carbs": 1, "fat": 2.5, "satFat": 1.5, "cholesterol": 10, "sodium": 60, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "cv-rp-hummus", "name": "Red Pepper Hummus", "serving": "1 scoop", "cal": 40, "protein": 2, "carbs": 5, "fat": 1.5, "satFat": 0, "cholesterol": 0, "sodium": 105, "fiber": 2, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-hummus", "name": "Hummus", "serving": "1 scoop", "cal": 50, "protein": 2, "carbs": 4, "fat": 2.5, "satFat": 0, "cholesterol": 0, "sodium": 90, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-eggplant", "name": "Roasted Eggplant", "serving": "1 scoop", "cal": 50, "protein": 0, "carbs": 2, "fat": 5, "satFat": 0.5, "cholesterol": 0, "sodium": 160, "fiber": 1, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-crazy-feta", "name": "Crazy Feta®", "serving": "1 scoop", "cal": 70, "protein": 4, "carbs": 1, "fat": 6, "satFat": 3, "cholesterol": 15, "sodium": 230, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "spicy"] },
+        { "id": "cv-harissa", "name": "Harissa", "serving": "1 scoop", "cal": 70, "protein": 1, "carbs": 5, "fat": 6, "satFat": 1, "cholesterol": 0, "sodium": 250, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df", "spicy"] }
+      ]
+    },
+    {
+      "id": "toppings",
+      "name": "Toppings",
+      "hint": "Fresh salads, roasted bites, olives & feta",
+      "items": [
+        { "id": "cv-tomato-cuc", "name": "Tomato + Cucumber", "serving": "1 scoop", "cal": 5, "protein": 0, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-pickles", "name": "Salt-Brined Pickles", "serving": "1 scoop", "cal": 5, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 180, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-persian-cuc", "name": "Persian Cucumber", "serving": "1 scoop", "cal": 15, "protein": 0, "carbs": 1, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 110, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-pickled-onion", "name": "Pickled Onions", "serving": "1 scoop", "cal": 20, "protein": 0, "carbs": 5, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 4, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-tomato-onion", "name": "Tomato + Onion", "serving": "1 scoop", "cal": 20, "protein": 0, "carbs": 2, "fat": 1.5, "satFat": 0, "cholesterol": 0, "sodium": 125, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-slaw", "name": "Sumac Cabbage Slaw", "serving": "1 scoop", "cal": 30, "protein": 1, "carbs": 3, "fat": 1.5, "satFat": 0, "cholesterol": 0, "sodium": 170, "fiber": 1, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-fiery-broccoli", "name": "Fiery Broccoli", "serving": "1 scoop", "cal": 35, "protein": 1, "carbs": 2, "fat": 2.5, "satFat": 0, "cholesterol": 0, "sodium": 170, "fiber": 1, "sugar": 1, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "cv-olives", "name": "Kalamata Olives", "serving": "1 scoop", "cal": 35, "protein": 0, "carbs": 2, "fat": 3, "satFat": 0.5, "cholesterol": 0, "sodium": 360, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-feta", "name": "Crumbled Feta", "serving": "1 scoop", "cal": 35, "protein": 3, "carbs": 0, "fat": 2.5, "satFat": 1.5, "cholesterol": 10, "sodium": 125, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "cv-corn", "name": "Fire-Roasted Corn", "serving": "1 scoop", "cal": 45, "protein": 1, "carbs": 5, "fat": 2.5, "satFat": 0, "cholesterol": 0, "sodium": 105, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-pita-crisps", "name": "Pita Crisps", "serving": "1 scoop", "cal": 70, "protein": 1, "carbs": 6, "fat": 5, "satFat": 1.5, "cholesterol": 0, "sodium": 25, "fiber": 0, "sugar": 0, "tags": ["v", "vg", "df"] },
+        { "id": "cv-avocado", "name": "Avocado", "serving": "1 scoop", "cal": 110, "protein": 1, "carbs": 6, "fat": 10, "satFat": 1.5, "cholesterol": 0, "sodium": 0, "fiber": 4, "sugar": 0, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "dressings",
+      "name": "Dressings & Sides",
+      "hint": "Yogurt Dill is the lightest dressing at 30 cal",
+      "items": [
+        { "id": "cv-yogurt-dill", "name": "Yogurt Dill", "serving": "1 portion", "cal": 30, "protein": 2, "carbs": 1, "fat": 2, "satFat": 1, "cholesterol": 5, "sodium": 190, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "cv-balsamic-date", "name": "Balsamic Date Vinaigrette", "serving": "1 portion", "cal": 60, "protein": 0, "carbs": 7, "fat": 4, "satFat": 0.5, "cholesterol": 0, "sodium": 250, "fiber": 1, "sugar": 5, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-strawberry-sesame", "name": "Strawberry Sesame", "serving": "1 portion", "cal": 60, "protein": 1, "carbs": 3, "fat": 5, "satFat": 0.5, "cholesterol": 0, "sodium": 130, "fiber": 1, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-hot-harissa-vin", "name": "Hot Harissa Vinaigrette", "serving": "1 portion", "cal": 70, "protein": 0, "carbs": 1, "fat": 7, "satFat": 1, "cholesterol": 0, "sodium": 270, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "cv-lemon-tahini", "name": "Lemon Herb Tahini", "serving": "1 portion", "cal": 70, "protein": 2, "carbs": 4, "fat": 6, "satFat": 1, "cholesterol": 0, "sodium": 140, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-skhug", "name": "Skhug", "serving": "1 portion", "cal": 80, "protein": 0, "carbs": 1, "fat": 9, "satFat": 1, "cholesterol": 0, "sodium": 150, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "cv-greek-vin", "name": "Greek Vinaigrette", "serving": "1 portion", "cal": 130, "protein": 0, "carbs": 1, "fat": 14, "satFat": 2, "cholesterol": 0, "sodium": 230, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-garlic-dressing", "name": "Garlic Dressing", "serving": "1 portion", "cal": 180, "protein": 0, "carbs": 0, "fat": 20, "satFat": 1.5, "cholesterol": 0, "sodium": 90, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "cv-pita-chips", "name": "Classic Pita Chips (Bag)", "serving": "1 bag", "cal": 280, "protein": 10, "carbs": 41, "fat": 8, "satFat": 1, "cholesterol": 0, "sodium": 630, "fiber": 5, "sugar": 2, "tags": ["v", "vg", "df"] },
+        { "id": "cv-harissa-chips", "name": "Harissa BBQ Pita Chips", "serving": "1 bag", "cal": 280, "protein": 10, "carbs": 43, "fat": 10, "satFat": 2, "cholesterol": 0, "sodium": 850, "fiber": 5, "sugar": 3, "tags": ["v", "vg", "df", "spicy"] }
+      ]
+    }
+  ]
+}

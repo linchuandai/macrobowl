@@ -1,0 +1,1387 @@
+{
+  "id": "justsalad",
+  "name": "Just Salad",
+  "color": "#157A57",
+  "subtitle": "Craft custom salads, warm bowls, market plates, and wraps with exact June 2026 official nutrition & allergen data.",
+  "source": {
+    "name": "Just Salad Nutrition & Allergen Guide PDF",
+    "url": "https://www.justsalad.com/documents/Just_Salad_Allergen_Guide_JUN26-C.pdf",
+    "allergensUrl": "https://www.justsalad.com/documents/Just_Salad_Allergen_Guide_JUN26-C.pdf",
+    "type": "Official PDF",
+    "updated": "June 2026",
+    "note": "Every nutrient value and allergen flag is transcribed directly from the June 2026 guide; dressings are listed per 1 oz serving."
+  },
+  "disclaimer": "Source: Just Salad Official Nutrition & Allergen Guide PDF (Just_Salad_Allergen_Guide_JUN26-C.pdf). Every nutrient value and allergen tag is transcribed directly from the June 2026 guide; dressings are listed per 1 oz serving.",
+  "formats": [
+    {
+      "id": "salad",
+      "name": "Salad",
+      "note": "Crisp greens base",
+      "autoItems": {}
+    },
+    {
+      "id": "warm-bowl",
+      "name": "Warm Bowl",
+      "note": "Grains + warm toppings",
+      "autoItems": {}
+    },
+    {
+      "id": "market-plate",
+      "name": "Market Plate",
+      "note": "Hearty protein plate",
+      "autoItems": {}
+    },
+    {
+      "id": "wrap",
+      "name": "HERO Wrap™",
+      "note": "+Wrap (170 cal, 33g fiber)",
+      "autoItems": {
+        "js-hero-wrap": 1
+      }
+    }
+  ],
+  "presets": [
+    {
+      "id": "js-high-pro",
+      "name": "Lean Protein Supergreens",
+      "tag": "High Protein",
+      "desc": "Supergreens, double oven roasted chicken, black lentils, edamame, pico, roasted cauliflower, lemon.",
+      "format": "salad",
+      "items": {
+        "js-supergreens": 1,
+        "js-roasted-chicken": 2,
+        "js-lentils": 1,
+        "js-edamame": 1,
+        "js-pico": 1,
+        "js-cauliflower": 1,
+        "js-lemon": 1
+      }
+    },
+    {
+      "id": "js-med-bowl",
+      "name": "Mezze Feta Bowl",
+      "tag": "Classic",
+      "desc": "Romaine, cabbage, oven roasted chicken, feta, Greek medley, avocado, cucumber tzatziki.",
+      "format": "salad",
+      "items": {
+        "js-romaine": 1,
+        "js-cabbage": 1,
+        "js-roasted-chicken": 1,
+        "js-feta": 1,
+        "js-greek-medley": 1,
+        "js-avocado": 1,
+        "js-tzatziki": 1
+      }
+    },
+    {
+      "id": "js-crispy-wrap",
+      "name": "Buffalo Chicken Wrap",
+      "tag": "HERO Wrap",
+      "desc": "HERO Wrap, braised chicken, romaine, sharp cheddar, pickled red cabbage, spicy buffalo ranch.",
+      "format": "wrap",
+      "items": {
+        "js-hero-wrap": 1,
+        "js-braised-chicken": 1,
+        "js-romaine": 1,
+        "js-cheddar": 1,
+        "js-pickled-cabbage": 1,
+        "js-buffalo-ranch": 1
+      }
+    },
+    {
+      "id": "js-plant",
+      "name": "Earth Lentil & Tofu",
+      "tag": "Vegan",
+      "desc": "Baby spinach, kale, organic sesame tofu, black lentils, sweet potatoes, avocado, balsamic vinegar.",
+      "format": "warm-bowl",
+      "items": {
+        "js-spinach": 1,
+        "js-kale": 1,
+        "js-tofu": 1,
+        "js-lentils": 1,
+        "js-sweet-potato": 1,
+        "js-avocado": 1,
+        "js-balsamic-vinegar": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "wrap",
+      "name": "Wraps & Bread",
+      "hint": "HERO Wrap™ auto-added for Wrap format",
+      "items": [
+        {
+          "id": "js-hero-wrap",
+          "name": "HERO Wraps™",
+          "serving": "1 wrap",
+          "cal": 170,
+          "protein": 15,
+          "carbs": 36,
+          "fat": 11,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 640,
+          "fiber": 33,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-focaccia",
+          "name": "Focaccia Bread (Side)",
+          "serving": "1 piece",
+          "cal": 60,
+          "protein": 2,
+          "carbs": 12,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 115,
+          "fiber": 0.5,
+          "sugar": 0.5,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bases",
+      "name": "Greens",
+      "hint": "Exact June 2026 values",
+      "items": [
+        {
+          "id": "js-supergreens",
+          "name": "Supergreens Blend",
+          "serving": "1 base",
+          "cal": 30,
+          "protein": 3,
+          "carbs": 6,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 50,
+          "fiber": 3,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-romaine",
+          "name": "Extra Crisp Romaine",
+          "serving": "1 base",
+          "cal": 30,
+          "protein": 2,
+          "carbs": 5,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 15,
+          "fiber": 4,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-kale",
+          "name": "Shredded Kale",
+          "serving": "1 base",
+          "cal": 25,
+          "protein": 2,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 10,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-spinach",
+          "name": "Baby Spinach",
+          "serving": "1 base",
+          "cal": 20,
+          "protein": 3,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 60,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-arugula",
+          "name": "Arugula",
+          "serving": "1 base",
+          "cal": 20,
+          "protein": 2,
+          "carbs": 3,
+          "fat": 0.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 20,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-cabbage",
+          "name": "Shredded Cabbage",
+          "serving": "1 base",
+          "cal": 10,
+          "protein": 0,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 10,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proteins",
+      "name": "Proteins",
+      "hint": "Oven Roasted Chicken gives 24g P for 140 cal",
+      "items": [
+        {
+          "id": "js-roasted-chicken",
+          "name": "Oven Roasted Chicken",
+          "serving": "1 portion",
+          "cal": 140,
+          "protein": 24,
+          "carbs": 0,
+          "fat": 5,
+          "satFat": 1,
+          "cholesterol": 65,
+          "sodium": 180,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "js-braised-chicken",
+          "name": "Braised Chicken",
+          "serving": "1 portion",
+          "cal": 240,
+          "protein": 24,
+          "carbs": 0,
+          "fat": 17,
+          "satFat": 4.5,
+          "cholesterol": 130,
+          "sodium": 350,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "js-crispy-chicken",
+          "name": "Oven Crispy Chicken",
+          "serving": "1 portion",
+          "cal": 160,
+          "protein": 10,
+          "carbs": 13,
+          "fat": 8,
+          "satFat": 1.5,
+          "cholesterol": 25,
+          "sodium": 380,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "df"
+          ]
+        },
+        {
+          "id": "js-impossible",
+          "name": "Impossible™ Chicken",
+          "serving": "1 portion",
+          "cal": 100,
+          "protein": 6,
+          "carbs": 8,
+          "fat": 4.5,
+          "satFat": 0.5,
+          "cholesterol": 0,
+          "sodium": 230,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-tofu",
+          "name": "Organic Sesame Tofu",
+          "serving": "1 portion",
+          "cal": 80,
+          "protein": 7,
+          "carbs": 1,
+          "fat": 6,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 140,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-egg",
+          "name": "Cage-free Jammy Egg",
+          "serving": "1 egg",
+          "cal": 70,
+          "protein": 6,
+          "carbs": 0,
+          "fat": 4.5,
+          "satFat": 1.5,
+          "cholesterol": 185,
+          "sodium": 70,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essentials",
+      "name": "Essentials & Grains",
+      "hint": "Grains, produce, roasted veg & crunchy toppers",
+      "items": [
+        {
+          "id": "js-basmati",
+          "name": "Basmati Rice",
+          "serving": "1 scoop",
+          "cal": 60,
+          "protein": 1,
+          "carbs": 11,
+          "fat": 1.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 45,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-quinoa",
+          "name": "Regenerative Organic Quinoa",
+          "serving": "1 scoop",
+          "cal": 50,
+          "protein": 1,
+          "carbs": 6,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-edamame",
+          "name": "Edamame",
+          "serving": "1 scoop",
+          "cal": 50,
+          "protein": 5,
+          "carbs": 4,
+          "fat": 2.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-chickpeas",
+          "name": "House-Cooked Chickpeas",
+          "serving": "1 scoop",
+          "cal": 70,
+          "protein": 3,
+          "carbs": 11,
+          "fat": 2.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 45,
+          "fiber": 2,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-greek-medley",
+          "name": "Greek Medley (Onion/Cuc/Chickpea)",
+          "serving": "1 scoop",
+          "cal": 50,
+          "protein": 1,
+          "carbs": 6,
+          "fat": 3,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 280,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-corn",
+          "name": "Roasted Corn",
+          "serving": "1 scoop",
+          "cal": 40,
+          "protein": 1,
+          "carbs": 9,
+          "fat": 0.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-beets",
+          "name": "Roasted Beets",
+          "serving": "1 scoop",
+          "cal": 70,
+          "protein": 2,
+          "carbs": 12,
+          "fat": 2.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 170,
+          "fiber": 2,
+          "sugar": 10,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-sweet-potato",
+          "name": "Roasted Sweet Potatoes",
+          "serving": "1 scoop",
+          "cal": 120,
+          "protein": 2,
+          "carbs": 19,
+          "fat": 4,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 90,
+          "fiber": 3,
+          "sugar": 6,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-cucumbers",
+          "name": "Sliced Cucumbers",
+          "serving": "1 scoop",
+          "cal": 10,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-tomatoes",
+          "name": "Sliced Grape Tomatoes",
+          "serving": "1 scoop",
+          "cal": 10,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-apples",
+          "name": "Sliced Apples",
+          "serving": "1 scoop",
+          "cal": 20,
+          "protein": 0,
+          "carbs": 5,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 4,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-pickled-cabbage",
+          "name": "Pickled Red Cabbage",
+          "serving": "1 scoop",
+          "cal": 15,
+          "protein": 0,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 60,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-pickled-onion",
+          "name": "Overnight Pickled Onion",
+          "serving": "1 scoop",
+          "cal": 20,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 15,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-cranberries",
+          "name": "Dried Cranberries",
+          "serving": "1 scoop",
+          "cal": 70,
+          "protein": 0,
+          "carbs": 19,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 1,
+          "sugar": 16,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-tortilla",
+          "name": "Crunchy Tortilla",
+          "serving": "1 scoop",
+          "cal": 80,
+          "protein": 1,
+          "carbs": 12,
+          "fat": 3.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 55,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-wonton",
+          "name": "Crunchy Wonton Strips",
+          "serving": "1 scoop",
+          "cal": 110,
+          "protein": 2,
+          "carbs": 15,
+          "fat": 3.5,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 190,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-pumpkin-seeds",
+          "name": "Tajín® Spiced Pumpkin Seeds",
+          "serving": "1 scoop",
+          "cal": 120,
+          "protein": 5,
+          "carbs": 15,
+          "fat": 5,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 90,
+          "fiber": 5,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-harissa-pita",
+          "name": "Spicy Harissa Pita",
+          "serving": "1 scoop",
+          "cal": 80,
+          "protein": 2,
+          "carbs": 12,
+          "fat": 2.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 150,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premiums",
+      "name": "Premiums",
+      "hint": "Avocado, lentils, pico & roasted vegetables",
+      "items": [
+        {
+          "id": "js-pico",
+          "name": "Homemade Pico de Gallo",
+          "serving": "1 scoop",
+          "cal": 15,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 170,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-cauliflower",
+          "name": "Roasted Cauliflower",
+          "serving": "1 scoop",
+          "cal": 50,
+          "protein": 2,
+          "carbs": 4,
+          "fat": 3.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 110,
+          "fiber": 2,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-buffalo-cauli",
+          "name": "Roasted Buffalo Cauliflower",
+          "serving": "1 scoop",
+          "cal": 45,
+          "protein": 2,
+          "carbs": 4,
+          "fat": 3,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 580,
+          "fiber": 2,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "js-fajitas-corn",
+          "name": "Roasted Fajitas + Corn",
+          "serving": "1 scoop",
+          "cal": 70,
+          "protein": 2,
+          "carbs": 13,
+          "fat": 2.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 250,
+          "fiber": 2,
+          "sugar": 5,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-mushrooms",
+          "name": "Roasted Mushrooms",
+          "serving": "1 scoop",
+          "cal": 90,
+          "protein": 3,
+          "carbs": 7,
+          "fat": 7,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 100,
+          "fiber": 3,
+          "sugar": 3,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-avocado",
+          "name": "Hass Avocado",
+          "serving": "1 scoop",
+          "cal": 90,
+          "protein": 1,
+          "carbs": 4,
+          "fat": 8,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 3,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-avo-mash",
+          "name": "Homemade Avocado Mash",
+          "serving": "1 scoop",
+          "cal": 130,
+          "protein": 2,
+          "carbs": 7,
+          "fat": 12,
+          "satFat": 1.5,
+          "cholesterol": 0,
+          "sodium": 110,
+          "fiber": 5,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-lentils",
+          "name": "Black Lentils",
+          "serving": "1 scoop",
+          "cal": 160,
+          "protein": 10,
+          "carbs": 24,
+          "fat": 3,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 150,
+          "fiber": 7,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cheeses",
+      "name": "Cheese",
+      "hint": "Watch sodium on shaved parmesan & feta",
+      "items": [
+        {
+          "id": "js-cotija",
+          "name": "Grated Cotija",
+          "serving": "1 scoop",
+          "cal": 70,
+          "protein": 4,
+          "carbs": 0,
+          "fat": 6,
+          "satFat": 3.5,
+          "cholesterol": 20,
+          "sodium": 280,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-feta",
+          "name": "Crumbled Feta",
+          "serving": "1 scoop",
+          "cal": 90,
+          "protein": 5,
+          "carbs": 1,
+          "fat": 7,
+          "satFat": 5,
+          "cholesterol": 30,
+          "sodium": 310,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-goat",
+          "name": "Hot Honey Goat Cheese",
+          "serving": "1 scoop",
+          "cal": 110,
+          "protein": 7,
+          "carbs": 4,
+          "fat": 7,
+          "satFat": 5,
+          "cholesterol": 15,
+          "sodium": 160,
+          "fiber": 0,
+          "sugar": 3,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-parmesan",
+          "name": "Shaved Parmesan",
+          "serving": "1 scoop",
+          "cal": 110,
+          "protein": 7,
+          "carbs": 4,
+          "fat": 7,
+          "satFat": 4,
+          "cholesterol": 20,
+          "sodium": 460,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-cheddar",
+          "name": "Sharp White Cheddar",
+          "serving": "1 scoop",
+          "cal": 130,
+          "protein": 7,
+          "carbs": 0,
+          "fat": 10,
+          "satFat": 6,
+          "cholesterol": 30,
+          "sodium": 200,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dressings",
+      "name": "Dressings (1 oz)",
+      "hint": "Exact 1 oz values & allergen flags from Just Salad June 2026 PDF",
+      "items": [
+        {
+          "id": "js-lime",
+          "name": "Fresh Lime",
+          "serving": "1 oz",
+          "cal": 0,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-lemon",
+          "name": "Fresh Lemon",
+          "serving": "1 oz",
+          "cal": 5,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-red-wine-vinegar",
+          "name": "Red Wine Vinegar",
+          "serving": "1 oz",
+          "cal": 5,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-balsamic-vinegar",
+          "name": "Balsamic Vinegar",
+          "serving": "1 oz",
+          "cal": 25,
+          "protein": 0,
+          "carbs": 5,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 5,
+          "fiber": 0,
+          "sugar": 4,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-tzatziki",
+          "name": "Cucumber Tzatziki",
+          "serving": "1 oz",
+          "cal": 35,
+          "protein": 2,
+          "carbs": 1,
+          "fat": 2.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 65,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-buffalo-ranch",
+          "name": "Spicy Buffalo Ranch",
+          "serving": "1 oz",
+          "cal": 90,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 9,
+          "satFat": 2,
+          "cholesterol": 10,
+          "sodium": 290,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "spicy"
+          ]
+        },
+        {
+          "id": "js-ranch",
+          "name": "Buttermilk Ranch",
+          "serving": "1 oz",
+          "cal": 110,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 11,
+          "satFat": 2.5,
+          "cholesterol": 10,
+          "sodium": 95,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-poblano-ranch",
+          "name": "Smoky Poblano Ranch",
+          "serving": "1 oz",
+          "cal": 110,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 11,
+          "satFat": 2.5,
+          "cholesterol": 10,
+          "sodium": 100,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "spicy"
+          ]
+        },
+        {
+          "id": "js-miso-ginger",
+          "name": "Miso Ginger Vinaigrette",
+          "serving": "1 oz",
+          "cal": 120,
+          "protein": 0,
+          "carbs": 3,
+          "fat": 11,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 390,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-honey-mustard",
+          "name": "Honey Mustard Vinaigrette",
+          "serving": "1 oz",
+          "cal": 130,
+          "protein": 0,
+          "carbs": 9,
+          "fat": 11,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 150,
+          "fiber": 0,
+          "sugar": 8,
+          "tags": [
+            "gf",
+            "v",
+            "df"
+          ]
+        },
+        {
+          "id": "js-cilantro-lime",
+          "name": "Cilantro Lime Vinaigrette",
+          "serving": "1 oz",
+          "cal": 140,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 16,
+          "satFat": 1.5,
+          "cholesterol": 0,
+          "sodium": 70,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-green-aji",
+          "name": "Green Aji Sauce",
+          "serving": "1 oz",
+          "cal": 140,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 16,
+          "satFat": 2,
+          "cholesterol": 5,
+          "sodium": 80,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "js-thai-peanut",
+          "name": "Thai Peanut",
+          "serving": "1 oz",
+          "cal": 140,
+          "protein": 1,
+          "carbs": 4,
+          "fat": 12,
+          "satFat": 1.5,
+          "cholesterol": 0,
+          "sodium": 140,
+          "fiber": 0,
+          "sugar": 3,
+          "tags": [
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "js-caesar",
+          "name": "Creamy Caesar",
+          "serving": "1 oz",
+          "cal": 150,
+          "protein": 1,
+          "carbs": 0,
+          "fat": 16,
+          "satFat": 2.5,
+          "cholesterol": 10,
+          "sodium": 190,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf"
+          ]
+        },
+        {
+          "id": "js-lemon-basil",
+          "name": "Lemon Basil Vinaigrette",
+          "serving": "1 oz",
+          "cal": 150,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 16,
+          "satFat": 1.5,
+          "cholesterol": 0,
+          "sodium": 105,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-balsamic-vin",
+          "name": "Balsamic Vinaigrette",
+          "serving": "1 oz",
+          "cal": 160,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 17,
+          "satFat": 1.5,
+          "cholesterol": 0,
+          "sodium": 60,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "js-chipotle-vin",
+          "name": "Chipotle Vinaigrette",
+          "serving": "1 oz",
+          "cal": 170,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 19,
+          "satFat": 2,
+          "cholesterol": 0,
+          "sodium": 135,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "js-evoo",
+          "name": "Extra Virgin Olive Oil",
+          "serving": "1 oz",
+          "cal": 240,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 28,
+          "satFat": 4,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    }
+  ]
+}

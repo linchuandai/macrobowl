@@ -1,0 +1,1161 @@
+{
+  "id": "sweetgreen",
+  "name": "Sweetgreen",
+  "color": "#2C5E2E",
+  "subtitle": "Build custom warm bowls, salads, and plates using exact values from Sweetgreen’s official Nutrition Overview PDF.",
+  "source": {
+    "name": "Sweetgreen Nutritional Overview PDF",
+    "url": "https://assets.ctfassets.net/eum7w7yri3zr/7qzNkzyPBQBya7k1CdhWqg/09492fe3cff02335d09d4a552136eff3/Nutrition_Overview_P5_24__1_.pdf",
+    "allergensUrl": "https://www.sweetgreen.com/menu",
+    "type": "Official PDF",
+    "updated": "P5 2024",
+    "note": "Standard serving sizes, macros, saturated fat, cholesterol, sodium, fiber, sugars, and allergen flags transcribed directly from Sweetgreen’s PDF."
+  },
+  "disclaimer": "Source: Sweetgreen Official Nutritional Overview PDF (Nutrition_Overview_P5_24). Exact standard serving sizes, calories, macros, saturated fat, cholesterol, sodium, fiber, sugars, and allergen tags transcribed directly from the PDF.",
+  "formats": [
+    {
+      "id": "salad",
+      "name": "Custom Salad",
+      "note": "Greens base",
+      "autoItems": {}
+    },
+    {
+      "id": "warm-bowl",
+      "name": "Warm Bowl",
+      "note": "Grains + greens",
+      "autoItems": {}
+    },
+    {
+      "id": "plate",
+      "name": "Protein Plate",
+      "note": "Protein + 2 warm sides",
+      "autoItems": {}
+    }
+  ],
+  "presets": [
+    {
+      "id": "sg-harvest",
+      "name": "Harvest Bowl",
+      "tag": "Bestseller",
+      "desc": "Roasted chicken, kale, wild rice, roasted sweet potatoes, apples, goat cheese, almonds, balsamic vinaigrette.",
+      "format": "warm-bowl",
+      "items": {
+        "sg-kale": 1,
+        "sg-wild-rice": 1,
+        "sg-chicken": 1,
+        "sg-sweet-potato": 1,
+        "sg-apples": 1,
+        "sg-goat-cheese": 1,
+        "sg-almonds": 1,
+        "sg-balsamic-vin": 1
+      }
+    },
+    {
+      "id": "sg-kale-caesar",
+      "name": "Kale Caesar",
+      "tag": "Official Recipe",
+      "desc": "Roasted chicken, kale, romaine, tomatoes, shaved parmesan, parmesan crisps, caesar, lime squeeze.",
+      "format": "salad",
+      "items": {
+        "sg-kale": 1,
+        "sg-romaine": 1,
+        "sg-chicken": 1,
+        "sg-tomatoes": 1,
+        "sg-parmesan": 1,
+        "sg-parm-crisps": 1,
+        "sg-caesar": 1,
+        "sg-lime": 1
+      }
+    },
+    {
+      "id": "sg-guac-greens",
+      "name": "Guacamole Greens",
+      "tag": "Official Recipe",
+      "desc": "Roasted chicken, spring mix, romaine, avocado, tomatoes, cabbage, tortilla chips, lime cilantro jalapeño.",
+      "format": "salad",
+      "items": {
+        "sg-spring-mix": 1,
+        "sg-romaine": 1,
+        "sg-chicken": 1,
+        "sg-avocado": 1,
+        "sg-tomatoes": 1,
+        "sg-cabbage": 1,
+        "sg-tortilla-chips": 1,
+        "sg-lime-cilantro-vin": 1,
+        "sg-lime": 1
+      }
+    },
+    {
+      "id": "sg-shroomami",
+      "name": "Shroomami",
+      "tag": "Vegan",
+      "desc": "Tofu, warm portobello mix, wild rice, kale, spicy broccoli, cucumbers, cabbage, almonds, miso sesame ginger.",
+      "format": "warm-bowl",
+      "items": {
+        "sg-wild-rice": 1,
+        "sg-kale": 1,
+        "sg-tofu": 1,
+        "sg-portobello": 1,
+        "sg-spicy-broccoli": 1,
+        "sg-cucumbers": 1,
+        "sg-cabbage": 1,
+        "sg-almonds": 1,
+        "sg-miso-ginger": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "bases",
+      "name": "Bases (Greens & Grains)",
+      "hint": "Official standard servings (g)",
+      "items": [
+        {
+          "id": "sg-kale",
+          "name": "Shredded Kale",
+          "serving": "70 g",
+          "cal": 35,
+          "protein": 3,
+          "carbs": 6,
+          "fat": 1,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 25,
+          "fiber": 3,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-romaine",
+          "name": "Chopped Romaine",
+          "serving": "140 g",
+          "cal": 25,
+          "protein": 1,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 8,
+          "fiber": 2,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-spinach",
+          "name": "Baby Spinach",
+          "serving": "53 g",
+          "cal": 15,
+          "protein": 1,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 40,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-spring-mix",
+          "name": "Spring Mix",
+          "serving": "70 g",
+          "cal": 15,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-wild-rice",
+          "name": "Wild Rice",
+          "serving": "95 g",
+          "cal": 155,
+          "protein": 3,
+          "carbs": 31,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 150,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-white-rice",
+          "name": "White Rice",
+          "serving": "95 g",
+          "cal": 120,
+          "protein": 2,
+          "carbs": 27,
+          "fat": 1,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 130,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-quinoa",
+          "name": "Herbed Quinoa",
+          "serving": "100 g",
+          "cal": 130,
+          "protein": 5,
+          "carbs": 21,
+          "fat": 3,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 340,
+          "fiber": 3,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proteins",
+      "name": "Proteins & Super Premiums",
+      "hint": "Exact values from Sweetgreen Nutrition Overview PDF",
+      "items": [
+        {
+          "id": "sg-chicken",
+          "name": "Roasted Chicken",
+          "serving": "78 g",
+          "cal": 110,
+          "protein": 21,
+          "carbs": 1,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 58,
+          "sodium": 254,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-blackened-chicken",
+          "name": "Blackened Chicken",
+          "serving": "80 g",
+          "cal": 110,
+          "protein": 15,
+          "carbs": 1,
+          "fat": 5,
+          "satFat": 1,
+          "cholesterol": 60,
+          "sodium": 360,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "sg-steak",
+          "name": "Caramelized Garlic Steak",
+          "serving": "1 portion",
+          "cal": 320,
+          "protein": 21,
+          "carbs": 7,
+          "fat": 24,
+          "satFat": 5,
+          "cholesterol": 50,
+          "sodium": 1200,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-salmon",
+          "name": "Miso Glazed Salmon",
+          "serving": "132 g",
+          "cal": 290,
+          "protein": 24,
+          "carbs": 13,
+          "fat": 15,
+          "satFat": 4,
+          "cholesterol": 60,
+          "sodium": 680,
+          "fiber": 0,
+          "sugar": 11,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-steelhead",
+          "name": "Miso Glazed Steelhead",
+          "serving": "132 g",
+          "cal": 200,
+          "protein": 24,
+          "carbs": 9,
+          "fat": 8,
+          "satFat": 2,
+          "cholesterol": 65,
+          "sodium": 470,
+          "fiber": 0,
+          "sugar": 7,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-tofu",
+          "name": "Roasted Tofu",
+          "serving": "75 g",
+          "cal": 100,
+          "protein": 7,
+          "carbs": 2,
+          "fat": 7,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 250,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-egg",
+          "name": "Hard Boiled Egg",
+          "serving": "50 g",
+          "cal": 70,
+          "protein": 7,
+          "carbs": 1,
+          "fat": 5,
+          "satFat": 2,
+          "cholesterol": 190,
+          "sodium": 70,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toppings",
+      "name": "Toppings & Warm Veg",
+      "hint": "Plus 1 toppings, warm sides & crunch",
+      "items": [
+        {
+          "id": "sg-apples",
+          "name": "Apples",
+          "serving": "32 g",
+          "cal": 20,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 1,
+          "sugar": 3,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-tomatoes",
+          "name": "Tomatoes",
+          "serving": "46 g",
+          "cal": 10,
+          "protein": 1,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 10,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-cucumbers",
+          "name": "Cucumbers",
+          "serving": "44 g",
+          "cal": 5,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-cabbage",
+          "name": "Shredded Cabbage",
+          "serving": "25 g",
+          "cal": 10,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 5,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-carrots",
+          "name": "Raw Carrots",
+          "serving": "23 g",
+          "cal": 10,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 15,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-pickled-onions",
+          "name": "Pickled Onions",
+          "serving": "38 g",
+          "cal": 20,
+          "protein": 0,
+          "carbs": 5,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 257,
+          "fiber": 0,
+          "sugar": 4,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-spicy-broccoli",
+          "name": "Spicy Broccoli",
+          "serving": "33 g",
+          "cal": 25,
+          "protein": 1,
+          "carbs": 3,
+          "fat": 1,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 120,
+          "fiber": 1,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "sg-chickpeas",
+          "name": "Chickpeas",
+          "serving": "43 g",
+          "cal": 45,
+          "protein": 2,
+          "carbs": 7,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 250,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-sweet-potato",
+          "name": "Roasted Sweet Potatoes",
+          "serving": "39 g",
+          "cal": 65,
+          "protein": 1,
+          "carbs": 13,
+          "fat": 1,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 301,
+          "fiber": 2,
+          "sugar": 7,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-warm-sweet-potato",
+          "name": "Warm Roasted Sweet Potatoes",
+          "serving": "72 g",
+          "cal": 85,
+          "protein": 2,
+          "carbs": 15,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 220,
+          "fiber": 2,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-portobello",
+          "name": "Warm Portobello Mix",
+          "serving": "65 g",
+          "cal": 110,
+          "protein": 5,
+          "carbs": 6,
+          "fat": 8,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 498,
+          "fiber": 3,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-avocado",
+          "name": "Avocado",
+          "serving": "87 g",
+          "cal": 160,
+          "protein": 3,
+          "carbs": 8,
+          "fat": 13,
+          "satFat": 3,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 9,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-almonds",
+          "name": "Roasted Almonds",
+          "serving": "14 g",
+          "cal": 80,
+          "protein": 3,
+          "carbs": 3,
+          "fat": 6,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 2,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-crispy-onions",
+          "name": "Crispy Onions",
+          "serving": "6 g",
+          "cal": 40,
+          "protein": 0,
+          "carbs": 3,
+          "fat": 3,
+          "satFat": 2,
+          "cholesterol": 0,
+          "sodium": 30,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-tortilla-chips",
+          "name": "Tortilla Chips (Topping)",
+          "serving": "16 g",
+          "cal": 80,
+          "protein": 1,
+          "carbs": 10,
+          "fat": 4,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 10,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-crispy-rice",
+          "name": "Crispy Rice",
+          "serving": "26 g",
+          "cal": 80,
+          "protein": 2,
+          "carbs": 14,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 260,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-zaatar",
+          "name": "Za'atar Breadcrumbs",
+          "serving": "15 g",
+          "cal": 65,
+          "protein": 3,
+          "carbs": 9,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 201,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premiums",
+      "name": "Cheese & Premiums",
+      "hint": "Blue cheese, goat cheese, parmesan, hummus & slaw",
+      "items": [
+        {
+          "id": "sg-parmesan",
+          "name": "Shaved Parmesan",
+          "serving": "17 g",
+          "cal": 65,
+          "protein": 6,
+          "carbs": 0,
+          "fat": 4,
+          "satFat": 3,
+          "cholesterol": 15,
+          "sodium": 156,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "sg-goat-cheese",
+          "name": "Goat Cheese",
+          "serving": "34 g",
+          "cal": 90,
+          "protein": 7,
+          "carbs": 0,
+          "fat": 7,
+          "satFat": 5,
+          "cholesterol": 15,
+          "sodium": 160,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "sg-parm-crisps",
+          "name": "Parmesan Crisps",
+          "serving": "20 g",
+          "cal": 100,
+          "protein": 6,
+          "carbs": 1,
+          "fat": 8,
+          "satFat": 5,
+          "cholesterol": 25,
+          "sodium": 480,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "sg-blue-cheese",
+          "name": "Blue Cheese",
+          "serving": "30 g",
+          "cal": 110,
+          "protein": 6,
+          "carbs": 1,
+          "fat": 9,
+          "satFat": 6,
+          "cholesterol": 25,
+          "sodium": 340,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "sg-hummus",
+          "name": "Hummus",
+          "serving": "47 g",
+          "cal": 80,
+          "protein": 4,
+          "carbs": 7,
+          "fat": 5,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 180,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-veg-slaw",
+          "name": "Veg Slaw",
+          "serving": "46 g",
+          "cal": 60,
+          "protein": 1,
+          "carbs": 4,
+          "fat": 5,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 190,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dressings",
+      "name": "Dressings, Sauces & Squeezes",
+      "hint": "Switch to 0.5× for dressing on the side",
+      "items": [
+        {
+          "id": "sg-lemon",
+          "name": "Lemon Squeeze",
+          "serving": "15 g",
+          "cal": 0,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-lime",
+          "name": "Lime Squeeze",
+          "serving": "15 g",
+          "cal": 5,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-balsamic-vinegar",
+          "name": "Balsamic Vinegar",
+          "serving": "15 g",
+          "cal": 15,
+          "protein": 0,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-hot-sauce",
+          "name": "Sweetgreen Hot Sauce",
+          "serving": "56 g",
+          "cal": 20,
+          "protein": 2,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 340,
+          "fiber": 2,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "sg-honey-bbq",
+          "name": "Honey BBQ Sauce",
+          "serving": "30 g",
+          "cal": 40,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 225,
+          "fiber": 0,
+          "sugar": 8,
+          "tags": [
+            "gf",
+            "v",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-pesto-vin",
+          "name": "Pesto Vinaigrette",
+          "serving": "39 g",
+          "cal": 110,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 9,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 160,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-evoo",
+          "name": "Extra Virgin Olive Oil",
+          "serving": "15 g",
+          "cal": 130,
+          "protein": 0,
+          "carbs": 0,
+          "fat": 14,
+          "satFat": 2,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-lime-cilantro-vin",
+          "name": "Lime Cilantro Jalapeño Vinaigrette",
+          "serving": "37 g",
+          "cal": 140,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 14,
+          "satFat": 2,
+          "cholesterol": 0,
+          "sodium": 60,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "sg-caesar",
+          "name": "Caesar Dressing",
+          "serving": "39 g",
+          "cal": 160,
+          "protein": 1,
+          "carbs": 1,
+          "fat": 17,
+          "satFat": 3,
+          "cholesterol": 20,
+          "sodium": 350,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf"
+          ]
+        },
+        {
+          "id": "sg-green-goddess",
+          "name": "Green Goddess Ranch",
+          "serving": "35 g",
+          "cal": 170,
+          "protein": 1,
+          "carbs": 1,
+          "fat": 18,
+          "satFat": 2,
+          "cholesterol": 10,
+          "sodium": 360,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "sg-hot-honey",
+          "name": "Hot Honey Mustard",
+          "serving": "41 g",
+          "cal": 170,
+          "protein": 0,
+          "carbs": 9,
+          "fat": 14,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 350,
+          "fiber": 0,
+          "sugar": 9,
+          "tags": [
+            "gf",
+            "v",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "sg-spicy-cashew",
+          "name": "Spicy Cashew",
+          "serving": "45 g",
+          "cal": 170,
+          "protein": 3,
+          "carbs": 4,
+          "fat": 15,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 370,
+          "fiber": 1,
+          "sugar": 4,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "sg-red-wine-vin",
+          "name": "Red Wine Vinaigrette",
+          "serving": "39 g",
+          "cal": 180,
+          "protein": 0,
+          "carbs": 2,
+          "fat": 19,
+          "satFat": 2,
+          "cholesterol": 0,
+          "sodium": 430,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-miso-ginger",
+          "name": "Miso Sesame Ginger",
+          "serving": "36 g",
+          "cal": 190,
+          "protein": 1,
+          "carbs": 2,
+          "fat": 20,
+          "satFat": 3,
+          "cholesterol": 0,
+          "sodium": 390,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "sg-balsamic-vin",
+          "name": "Balsamic Vinaigrette",
+          "serving": "41 g",
+          "cal": 210,
+          "protein": 0,
+          "carbs": 5,
+          "fat": 22,
+          "satFat": 3,
+          "cholesterol": 0,
+          "sodium": 290,
+          "fiber": 0,
+          "sugar": 4,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    }
+  ]
+}

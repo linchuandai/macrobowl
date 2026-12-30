@@ -1,0 +1,723 @@
+{
+  "id": "chipotle",
+  "name": "Chipotle",
+  "color": "#A81612",
+  "subtitle": "Build your burrito, bowl, salad, tacos, or quesadilla with live macros and FDA Nutrition Facts.",
+  "source": {
+    "name": "Chipotle Nutrition Calculator",
+    "url": "https://www.chipotle.com/nutrition-calculator",
+    "allergensUrl": "https://www.chipotle.com/allergens",
+    "type": "Interactive Web Tool",
+    "updated": "U.S. Published Disclosures",
+    "note": "Chipotle does not publish a static downloadable U.S. PDF; values reflect published U.S. standard serving disclosures."
+  },
+  "disclaimer": "Nutrition estimates are based on Chipotle’s published U.S. standard serving nutrition disclosures. Exact values may vary by location, preparation, and seasonal ingredients.",
+  "formats": [
+    {
+      "id": "bowl",
+      "name": "Burrito Bowl",
+      "note": "No tortilla",
+      "autoItems": {},
+      "hiddenCategories": ["wraps"]
+    },
+    {
+      "id": "burrito",
+      "name": "Burrito",
+      "note": "+Flour tortilla (320 cal)",
+      "autoItems": {
+        "ch-tortilla-burrito": 1
+      }
+    },
+    {
+      "id": "salad",
+      "name": "Salad",
+      "note": "Supergreens base",
+      "autoItems": {
+        "ch-supergreens": 1
+      },
+      "hiddenCategories": ["wraps"]
+    },
+    {
+      "id": "soft-tacos",
+      "name": "Soft Tacos (3)",
+      "note": "+3 flour tortillas",
+      "autoItems": {
+        "ch-tortilla-soft": 1
+      }
+    },
+    {
+      "id": "crispy-tacos",
+      "name": "Crispy Tacos (3)",
+      "note": "+3 corn shells",
+      "autoItems": {
+        "ch-tortilla-crispy": 1
+      }
+    },
+    {
+      "id": "quesadilla",
+      "name": "Quesadilla",
+      "note": "Tortilla + cheese",
+      "autoItems": {
+        "ch-tortilla-burrito": 1,
+        "ch-cheese": 1.5
+      }
+    }
+  ],
+  "presets": [
+    {
+      "id": "ch-high-protein",
+      "name": "High-Protein Chicken Bowl",
+      "tag": "Popular",
+      "desc": "Double chicken, brown rice, black beans, fajitas, pico, green salsa, cheese.",
+      "format": "bowl",
+      "items": {
+        "ch-chicken": 2,
+        "ch-brown-rice": 1,
+        "ch-black-beans": 1,
+        "ch-fajita": 1,
+        "ch-tomato-salsa": 1,
+        "ch-green-salsa": 1,
+        "ch-cheese": 1,
+        "ch-lettuce": 1
+      }
+    },
+    {
+      "id": "ch-classic-burrito",
+      "name": "Classic Steak Burrito",
+      "tag": "Classic",
+      "desc": "Flour tortilla, steak, white rice, black beans, corn salsa, sour cream, cheese.",
+      "format": "burrito",
+      "items": {
+        "ch-tortilla-burrito": 1,
+        "ch-steak": 1,
+        "ch-white-rice": 1,
+        "ch-black-beans": 1,
+        "ch-corn-salsa": 1,
+        "ch-sour-cream": 1,
+        "ch-cheese": 1,
+        "ch-tomato-salsa": 1
+      }
+    },
+    {
+      "id": "ch-lean-cut",
+      "name": "Lean Cut Salad",
+      "tag": "Light Cut",
+      "desc": "Supergreens, chicken, fajita veggies, pico, hot salsa, corn, guac (light).",
+      "format": "salad",
+      "items": {
+        "ch-supergreens": 1,
+        "ch-chicken": 1,
+        "ch-fajita": 1,
+        "ch-tomato-salsa": 1,
+        "ch-red-salsa": 1,
+        "ch-black-beans": 0.5,
+        "ch-guac": 0.5
+      }
+    },
+    {
+      "id": "ch-veggie-guac",
+      "name": "Sofritas & Guac Bowl",
+      "tag": "Vegan",
+      "desc": "Sofritas, white rice, pinto beans, fajitas, corn salsa, green salsa, guac.",
+      "format": "bowl",
+      "items": {
+        "ch-sofritas": 1,
+        "ch-white-rice": 1,
+        "ch-pinto-beans": 1,
+        "ch-fajita": 1,
+        "ch-corn-salsa": 1,
+        "ch-green-salsa": 1,
+        "ch-guac": 1,
+        "ch-lettuce": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "wraps",
+      "name": "Tortillas & Shells",
+      "hint": "Choose 1 · Auto-added with Burrito, Tacos, or Quesadilla",
+      "selectionMode": "single",
+      "items": [
+        {
+          "id": "ch-tortilla-burrito",
+          "name": "Flour Tortilla (Burrito)",
+          "serving": "1 tortilla",
+          "cal": 320,
+          "protein": 8,
+          "carbs": 50,
+          "fat": 9,
+          "satFat": 0.5,
+          "cholesterol": 0,
+          "sodium": 600,
+          "fiber": 3,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-tortilla-soft",
+          "name": "Soft Flour Tortillas",
+          "serving": "3 taco shells",
+          "cal": 240,
+          "protein": 6,
+          "carbs": 39,
+          "fat": 7.5,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 480,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-tortilla-crispy",
+          "name": "Crispy Corn Tortillas",
+          "serving": "3 taco shells",
+          "cal": 210,
+          "protein": 3,
+          "carbs": 30,
+          "fat": 9,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 105,
+          "fiber": 3,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protein",
+      "name": "Protein",
+      "hint": "Use Extra (2×) for double meat or Light (0.5×) for half-and-half",
+      "items": [
+        {
+          "id": "ch-chicken",
+          "name": "Chicken",
+          "serving": "4 oz",
+          "cal": 180,
+          "protein": 32,
+          "carbs": 0,
+          "fat": 7,
+          "satFat": 2,
+          "cholesterol": 115,
+          "sodium": 310,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-steak",
+          "name": "Steak",
+          "serving": "4 oz",
+          "cal": 150,
+          "protein": 21,
+          "carbs": 1,
+          "fat": 6,
+          "satFat": 2,
+          "cholesterol": 65,
+          "sodium": 330,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-barbacoa",
+          "name": "Barbacoa",
+          "serving": "4 oz",
+          "cal": 170,
+          "protein": 24,
+          "carbs": 2,
+          "fat": 7,
+          "satFat": 2.5,
+          "cholesterol": 65,
+          "sodium": 530,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "ch-carnitas",
+          "name": "Carnitas",
+          "serving": "4 oz",
+          "cal": 210,
+          "protein": 23,
+          "carbs": 0,
+          "fat": 12,
+          "satFat": 4,
+          "cholesterol": 70,
+          "sodium": 450,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-sofritas",
+          "name": "Sofritas (Tofu)",
+          "serving": "4 oz",
+          "cal": 150,
+          "protein": 8,
+          "carbs": 9,
+          "fat": 10,
+          "satFat": 1.5,
+          "cholesterol": 0,
+          "sodium": 560,
+          "fiber": 3,
+          "sugar": 5,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "ch-brisket",
+          "name": "Smoked Brisket (Seasonal)",
+          "serving": "4 oz",
+          "cal": 360,
+          "protein": 22,
+          "carbs": 6,
+          "fat": 27,
+          "satFat": 11,
+          "cholesterol": 85,
+          "sodium": 390,
+          "fiber": 0,
+          "sugar": 5,
+          "tags": [
+            "gf",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bases",
+      "name": "Rice & Greens",
+      "hint": "Pick Light (0.5×) on both rice options for half-and-half",
+      "items": [
+        {
+          "id": "ch-white-rice",
+          "name": "Cilantro-Lime White Rice",
+          "serving": "4 oz",
+          "cal": 210,
+          "protein": 4,
+          "carbs": 36,
+          "fat": 4,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 350,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-brown-rice",
+          "name": "Cilantro-Lime Brown Rice",
+          "serving": "4 oz",
+          "cal": 210,
+          "protein": 4,
+          "carbs": 36,
+          "fat": 5.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 195,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-supergreens",
+          "name": "Supergreens Lettuce Blend",
+          "serving": "3 oz",
+          "cal": 15,
+          "protein": 1,
+          "carbs": 3,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 15,
+          "fiber": 2,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beans",
+      "name": "Beans",
+      "hint": "High-fiber plant protein boost",
+      "items": [
+        {
+          "id": "ch-black-beans",
+          "name": "Black Beans",
+          "serving": "4 oz",
+          "cal": 130,
+          "protein": 8,
+          "carbs": 22,
+          "fat": 1.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 340,
+          "fiber": 8,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-pinto-beans",
+          "name": "Pinto Beans",
+          "serving": "4 oz",
+          "cal": 130,
+          "protein": 8,
+          "carbs": 21,
+          "fat": 1.5,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 390,
+          "fiber": 8,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toppings",
+      "name": "Salsas, Dairy & Toppings",
+      "hint": "Stack salsas, veggies, cheese, guac, or queso",
+      "items": [
+        {
+          "id": "ch-fajita",
+          "name": "Fajita Vegetables",
+          "serving": "2.75 oz",
+          "cal": 20,
+          "protein": 1,
+          "carbs": 5,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 150,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-tomato-salsa",
+          "name": "Fresh Tomato Salsa (Mild)",
+          "serving": "3.5 oz",
+          "cal": 25,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 550,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-corn-salsa",
+          "name": "Roasted Chili-Corn Salsa",
+          "serving": "3.5 oz",
+          "cal": 80,
+          "protein": 3,
+          "carbs": 16,
+          "fat": 2,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 330,
+          "fiber": 2,
+          "sugar": 4,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-green-salsa",
+          "name": "Tomatillo-Green Chili Salsa",
+          "serving": "2 oz",
+          "cal": 15,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 260,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "ch-red-salsa",
+          "name": "Tomatillo-Red Chili Salsa (Hot)",
+          "serving": "2 oz",
+          "cal": 30,
+          "protein": 0,
+          "carbs": 4,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 500,
+          "fiber": 1,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df",
+            "spicy"
+          ]
+        },
+        {
+          "id": "ch-sour-cream",
+          "name": "Sour Cream",
+          "serving": "2 oz",
+          "cal": 110,
+          "protein": 2,
+          "carbs": 2,
+          "fat": 9,
+          "satFat": 7,
+          "cholesterol": 40,
+          "sodium": 30,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "ch-cheese",
+          "name": "Monterey Jack Cheese",
+          "serving": "1 oz",
+          "cal": 110,
+          "protein": 6,
+          "carbs": 1,
+          "fat": 8,
+          "satFat": 5,
+          "cholesterol": 30,
+          "sodium": 190,
+          "fiber": 0,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "ch-guac",
+          "name": "Guacamole",
+          "serving": "4 oz",
+          "cal": 230,
+          "protein": 2,
+          "carbs": 8,
+          "fat": 22,
+          "satFat": 2,
+          "cholesterol": 0,
+          "sodium": 370,
+          "fiber": 6,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-queso",
+          "name": "Queso Blanco",
+          "serving": "2 oz",
+          "cal": 120,
+          "protein": 4,
+          "carbs": 4,
+          "fat": 9,
+          "satFat": 5,
+          "cholesterol": 25,
+          "sodium": 360,
+          "fiber": 0,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "ch-lettuce",
+          "name": "Romaine Lettuce",
+          "serving": "1 oz",
+          "cal": 5,
+          "protein": 0,
+          "carbs": 1,
+          "fat": 0,
+          "satFat": 0,
+          "cholesterol": 0,
+          "sodium": 0,
+          "fiber": 1,
+          "sugar": 0,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Dressings & Sides",
+      "hint": "Optional add-ons served on the side",
+      "items": [
+        {
+          "id": "ch-vinaigrette",
+          "name": "Chipotle-Honey Vinaigrette",
+          "serving": "2 oz side",
+          "cal": 220,
+          "protein": 1,
+          "carbs": 18,
+          "fat": 16,
+          "satFat": 1,
+          "cholesterol": 0,
+          "sodium": 850,
+          "fiber": 0,
+          "sugar": 18,
+          "tags": [
+            "gf",
+            "v",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-chips",
+          "name": "Tortilla Chips (Regular)",
+          "serving": "4 oz bag",
+          "cal": 540,
+          "protein": 7,
+          "carbs": 73,
+          "fat": 25,
+          "satFat": 3.5,
+          "cholesterol": 0,
+          "sodium": 390,
+          "fiber": 7,
+          "sugar": 1,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        },
+        {
+          "id": "ch-side-queso",
+          "name": "Side of Queso Blanco",
+          "serving": "4 oz",
+          "cal": 240,
+          "protein": 9,
+          "carbs": 7,
+          "fat": 18,
+          "satFat": 10,
+          "cholesterol": 50,
+          "sodium": 720,
+          "fiber": 0,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v"
+          ]
+        },
+        {
+          "id": "ch-chips-lg",
+          "name": "Tortilla Chips (Large)",
+          "serving": "6 oz bag",
+          "cal": 810,
+          "protein": 11,
+          "carbs": 110,
+          "fat": 38,
+          "satFat": 5,
+          "cholesterol": 0,
+          "sodium": 580,
+          "fiber": 11,
+          "sugar": 2,
+          "tags": [
+            "gf",
+            "v",
+            "vg",
+            "df"
+          ]
+        }
+      ]
+    }
+  ]
+}

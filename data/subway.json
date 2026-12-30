@@ -1,0 +1,192 @@
+{
+  "id": "subway",
+  "name": "Subway",
+  "color": "#008C15",
+  "subtitle": "Build custom 6\" subs, footlongs (set 2×), wraps, protein bowls, and salads with Subway’s official October 2026 U.S. Nutrition PDF.",
+  "source": {
+    "name": "Subway U.S. Nutrition Information PDF",
+    "url": "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf",
+    "allergensUrl": "https://media.subway.com/dam/urn:aaid:aem:359a9f3d-2719-453b-9395-030f54968cbe/original/as/us-allergens-en.pdf",
+    "type": "Official PDF",
+    "updated": "October 2026",
+    "note": "Component values are exact 6\" sandwich portions from page 3–4 of Subway’s October 2026 PDF. For a Footlong, switch bread, protein, cheese & sauce to 2× (Double)."
+  },
+  "disclaimer": "Source: Subway U.S. Nutrition Information PDF (October 2026).",
+  "formats": [
+    { "id": "six-inch", "name": "6\" Sub", "note": "Hearty Multigrain", "autoItems": { "sw-multigrain": 1 } },
+    { "id": "footlong", "name": "Footlong", "note": "2× Multigrain bread", "autoItems": { "sw-multigrain": 2 } },
+    { "id": "wrap", "name": "12\" Wrap", "note": "+Wrap (300 cal)", "autoItems": { "sw-wrap-12": 1 } },
+    { "id": "bowl", "name": "Protein Bowl / Salad", "note": "No bread base", "autoItems": { "sw-lettuce": 1, "sw-spinach": 1 }, "hiddenCategories": ["breads"] }
+  ],
+  "presets": [
+    {
+      "id": "sw-fresh-fit-turkey",
+      "name": "Fresh Fit Turkey 6\"",
+      "tag": "Lean",
+      "desc": "Multigrain, oven-roasted turkey, lettuce, spinach, tomatoes, cucumbers, onions, peppers, yellow mustard.",
+      "format": "six-inch",
+      "items": {
+        "sw-multigrain": 1,
+        "sw-turkey": 1,
+        "sw-lettuce": 1,
+        "sw-spinach": 1,
+        "sw-tomatoes": 1,
+        "sw-cucumbers": 1,
+        "sw-onions": 1,
+        "sw-green-peppers": 1,
+        "sw-yellow-mustard": 1
+      }
+    },
+    {
+      "id": "sw-chicken-bowl",
+      "name": "Grilled Chicken Protein Bowl",
+      "tag": "High Protein",
+      "desc": "Double grilled chicken, shredded monterey cheddar, lettuce, spinach, tomatoes, cucumbers, baja chipotle.",
+      "format": "bowl",
+      "items": {
+        "sw-grilled-chicken": 2,
+        "sw-monterey": 1,
+        "sw-lettuce": 1,
+        "sw-spinach": 1,
+        "sw-tomatoes": 1,
+        "sw-cucumbers": 1,
+        "sw-jalapenos": 1,
+        "sw-baja-chipotle": 1
+      }
+    },
+    {
+      "id": "sw-footlong-steak",
+      "name": "Footlong Steak & Cheese",
+      "tag": "Footlong",
+      "desc": "2× Italian Herbs & Cheese, 2× steak, 2× provolone, onions, green peppers, baja chipotle.",
+      "format": "footlong",
+      "items": {
+        "sw-herbs-cheese": 2,
+        "sw-steak": 2,
+        "sw-provolone": 2,
+        "sw-onions": 1,
+        "sw-green-peppers": 1,
+        "sw-baja-chipotle": 2
+      }
+    },
+    {
+      "id": "sw-teriyaki-6",
+      "name": "Sweet Onion Teriyaki 6\"",
+      "tag": "Popular",
+      "desc": "Hearty Multigrain, teriyaki glazed chicken, provolone, lettuce, tomatoes, green peppers, sweet onion teriyaki.",
+      "format": "six-inch",
+      "items": {
+        "sw-multigrain": 1,
+        "sw-teriyaki-chicken": 1,
+        "sw-provolone": 1,
+        "sw-lettuce": 1,
+        "sw-tomatoes": 1,
+        "sw-green-peppers": 1,
+        "sw-sweet-onion": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "breads",
+      "name": "Breads & Wraps (6\" Portion)",
+      "hint": "Choose 1 · Use 2× for Footlong",
+      "selectionMode": "single",
+      "items": [
+        { "id": "sw-multigrain", "name": "Hearty Multigrain Bread", "serving": "6\" (71g)", "cal": 200, "protein": 9, "carbs": 36, "fat": 3, "satFat": 0, "cholesterol": 0, "sodium": 350, "fiber": 3, "sugar": 4, "tags": ["v", "vg", "df"] },
+        { "id": "sw-italian", "name": "Artisan Italian Bread", "serving": "6\" (71g)", "cal": 210, "protein": 8, "carbs": 39, "fat": 2, "satFat": 1, "cholesterol": 0, "sodium": 380, "fiber": 1, "sugar": 3, "tags": ["v", "vg", "df"] },
+        { "id": "sw-flatbread", "name": "Artisan Flatbread", "serving": "6\" (78g)", "cal": 220, "protein": 6, "carbs": 39, "fat": 4, "satFat": 1, "cholesterol": 0, "sodium": 380, "fiber": 1, "sugar": 2, "tags": ["v", "vg", "df"] },
+        { "id": "sw-jalapeno-cheddar", "name": "Jalapeño Cheddar Bread", "serving": "6\" (82g)", "cal": 240, "protein": 9, "carbs": 39, "fat": 5, "satFat": 2, "cholesterol": 5, "sodium": 500, "fiber": 2, "sugar": 3, "tags": ["v", "spicy"] },
+        { "id": "sw-herbs-cheese", "name": "Italian Herbs & Cheese Bread", "serving": "6\" (82g)", "cal": 250, "protein": 10, "carbs": 42, "fat": 5, "satFat": 2, "cholesterol": 10, "sodium": 580, "fiber": 2, "sugar": 3, "tags": ["v"] },
+        { "id": "sw-wrap-12", "name": "12\" Wrap", "serving": "1 wrap (102g)", "cal": 300, "protein": 8, "carbs": 50, "fat": 8, "satFat": 1, "cholesterol": 0, "sodium": 580, "fiber": 2, "sugar": 2, "tags": ["v", "vg", "df"] },
+        { "id": "sw-wrap-9", "name": "9\" Wrap (Pocket)", "serving": "1 pocket (52g)", "cal": 150, "protein": 4, "carbs": 26, "fat": 3, "satFat": 1, "cholesterol": 0, "sodium": 340, "fiber": 0.5, "sugar": 0, "tags": ["v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "proteins",
+      "name": "Individual Proteins (6\" Portion)",
+      "hint": "Double (2×) for Footlong, Protein Bowl, or Wrap",
+      "items": [
+        { "id": "sw-turkey", "name": "Oven-Roasted Turkey", "serving": "57g", "cal": 50, "protein": 11, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 25, "sodium": 450, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-ham", "name": "Black Forest Ham", "serving": "57g", "cal": 70, "protein": 10, "carbs": 2, "fat": 2, "satFat": 1, "cholesterol": 30, "sodium": 490, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-grilled-chicken", "name": "Grilled Chicken", "serving": "71g", "cal": 80, "protein": 16, "carbs": 1, "fat": 2, "satFat": 2, "cholesterol": 50, "sodium": 210, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-roast-beef", "name": "Roast Beef", "serving": "71g", "cal": 80, "protein": 15, "carbs": 2, "fat": 2, "satFat": 1, "cholesterol": 35, "sodium": 420, "fiber": 0, "sugar": 2, "tags": ["gf", "df"] },
+        { "id": "sw-rotisserie", "name": "Rotisserie-Style Chicken", "serving": "71g", "cal": 90, "protein": 15, "carbs": 0, "fat": 4, "satFat": 1, "cholesterol": 50, "sodium": 400, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "sw-club-meats", "name": "Subway Club® Meats", "serving": "92g", "cal": 100, "protein": 17, "carbs": 3, "fat": 3, "satFat": 1, "cholesterol": 45, "sodium": 690, "fiber": 0, "sugar": 2, "tags": ["gf", "df"] },
+        { "id": "sw-steak", "name": "Steak (no cheese)", "serving": "71g", "cal": 110, "protein": 17, "carbs": 2, "fat": 5, "satFat": 2, "cholesterol": 55, "sodium": 450, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-teriyaki-chicken", "name": "Sweet Onion Teriyaki Chicken", "serving": "85g", "cal": 110, "protein": 16, "carbs": 9, "fat": 2, "satFat": 1, "cholesterol": 50, "sodium": 350, "fiber": 0, "sugar": 8, "tags": ["df"] },
+        { "id": "sw-cold-cut", "name": "Cold Cut Combo® Meats", "serving": "64g", "cal": 110, "protein": 9, "carbs": 1, "fat": 8, "satFat": 1, "cholesterol": 45, "sodium": 620, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-american-club", "name": "All-American Club Meats", "serving": "72g", "cal": 140, "protein": 15, "carbs": 2, "fat": 7, "satFat": 3, "cholesterol": 45, "sodium": 650, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-bacon", "name": "Bacon (2 strips)", "serving": "15g", "cal": 80, "protein": 5, "carbs": 1, "fat": 6, "satFat": 3, "cholesterol": 15, "sodium": 170, "fiber": 0, "sugar": 1, "tags": ["gf", "df"] },
+        { "id": "sw-pepperoni", "name": "Pepperoni (3 slices)", "serving": "18g", "cal": 80, "protein": 3, "carbs": 1, "fat": 7, "satFat": 3, "cholesterol": 20, "sodium": 290, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "sw-salami", "name": "Genoa Salami (3 slices)", "serving": "18g", "cal": 70, "protein": 3, "carbs": 1, "fat": 6, "satFat": 3, "cholesterol": 20, "sodium": 260, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "sw-veggie-patty", "name": "Veggie Patty", "serving": "85g", "cal": 170, "protein": 6, "carbs": 17, "fat": 9, "satFat": 1, "cholesterol": 0, "sodium": 320, "fiber": 8, "sugar": 2, "tags": ["v", "vg", "df"] },
+        { "id": "sw-egg-patty", "name": "Egg Patty", "serving": "85g", "cal": 180, "protein": 10, "carbs": 2, "fat": 15, "satFat": 4, "cholesterol": 240, "sodium": 220, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "df"] },
+        { "id": "sw-meatballs", "name": "Meatballs", "serving": "136g", "cal": 250, "protein": 12, "carbs": 13, "fat": 17, "satFat": 7, "cholesterol": 35, "sodium": 700, "fiber": 2, "sugar": 4, "tags": ["df"] },
+        { "id": "sw-tuna", "name": "Tuna", "serving": "74g", "cal": 250, "protein": 12, "carbs": 0, "fat": 23, "satFat": 2, "cholesterol": 40, "sodium": 310, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] }
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese (6\" Portion)",
+      "hint": "Double (2×) for Footlong",
+      "items": [
+        { "id": "sw-parmesan", "name": "Grated Parmesan", "serving": "1g", "cal": 5, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 25, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "sw-american", "name": "American Cheese", "serving": "23g", "cal": 80, "protein": 4, "carbs": 1, "fat": 7, "satFat": 5, "cholesterol": 20, "sodium": 420, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "sw-provolone", "name": "Provolone", "serving": "25g", "cal": 90, "protein": 6, "carbs": 1, "fat": 7, "satFat": 4, "cholesterol": 20, "sodium": 220, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "sw-pepperjack", "name": "Pepperjack", "serving": "28g", "cal": 100, "protein": 5, "carbs": 1, "fat": 8, "satFat": 5, "cholesterol": 25, "sodium": 480, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "spicy"] },
+        { "id": "sw-monterey", "name": "Shredded Monterey Cheddar", "serving": "28g", "cal": 110, "protein": 7, "carbs": 1, "fat": 9, "satFat": 5, "cholesterol": 25, "sodium": 170, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] }
+      ]
+    },
+    {
+      "id": "veggies",
+      "name": "Vegetables & Avocado",
+      "hint": "Virtually zero calories except avocado",
+      "items": [
+        { "id": "sw-lettuce", "name": "Lettuce", "serving": "21g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-spinach", "name": "Baby Spinach", "serving": "7g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 5, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-tomatoes", "name": "Tomatoes (3 wheels)", "serving": "35g", "cal": 5, "protein": 0, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-cucumbers", "name": "Cucumbers (3 slices)", "serving": "14g", "cal": 0, "protein": 0, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-onions", "name": "Onions", "serving": "7g", "cal": 0, "protein": 0, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-green-peppers", "name": "Green Peppers (3 strips)", "serving": "7g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-pickles", "name": "Crinkle Pickles (3 chips)", "serving": "12g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 160, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-banana-peppers", "name": "Banana Peppers (3 rings)", "serving": "4g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 65, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-jalapenos", "name": "Jalapeño Peppers (3 rings)", "serving": "4g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 70, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "sw-olives", "name": "Black Olives (3 rings)", "serving": "3g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 20, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-avocado-sliced", "name": "Sliced Avocado", "serving": "28g", "cal": 45, "protein": 1, "carbs": 2, "fat": 4, "satFat": 1, "cholesterol": 0, "sodium": 0, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-avocado-smashed", "name": "Smashed Avocado", "serving": "35g", "cal": 70, "protein": 1, "carbs": 3, "fat": 6, "satFat": 1, "cholesterol": 0, "sodium": 130, "fiber": 2, "sugar": 0, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "sauces",
+      "name": "Sauces & Condiments (6\" Portion)",
+      "hint": "Double (2×) for salad dressings or Footlongs",
+      "items": [
+        { "id": "sw-red-wine-vin", "name": "Red Wine Vinegar", "serving": "4g", "cal": 0, "protein": 0, "carbs": 0, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-buffalo", "name": "Frank's RedHot® Buffalo", "serving": "14g", "cal": 0, "protein": 0, "carbs": 1, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 440, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "sw-yellow-mustard", "name": "Yellow Mustard", "serving": "14g", "cal": 10, "protein": 0, "carbs": 1, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 170, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-bbq", "name": "BBQ Sauce", "serving": "14g", "cal": 25, "protein": 0, "carbs": 6, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 115, "fiber": 0, "sugar": 5, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-sweet-onion", "name": "Sweet Onion Teriyaki Sauce", "serving": "14g", "cal": 30, "protein": 0, "carbs": 7, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 130, "fiber": 0, "sugar": 6, "tags": ["v", "vg", "df"] },
+        { "id": "sw-hot-honey", "name": "Hot Honey Sauce", "serving": "14g", "cal": 30, "protein": 0, "carbs": 8, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 120, "fiber": 0, "sugar": 8, "tags": ["gf", "v", "df", "spicy"] },
+        { "id": "sw-oil-vin", "name": "Olive Oil Blend & Vinegar", "serving": "9g", "cal": 45, "protein": 0, "carbs": 0, "fat": 5, "satFat": 0, "cholesterol": 0, "sodium": 0, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "sw-mvp-vin", "name": "MVP Parmesan Vinaigrette®", "serving": "14g", "cal": 60, "protein": 0, "carbs": 1, "fat": 6, "satFat": 1, "cholesterol": 0, "sodium": 140, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "sw-honey-mustard", "name": "Honey Mustard", "serving": "14g", "cal": 60, "protein": 0, "carbs": 3, "fat": 5, "satFat": 1, "cholesterol": 5, "sodium": 125, "fiber": 0, "sugar": 3, "tags": ["gf", "v", "df"] },
+        { "id": "sw-baja-chipotle", "name": "Baja Chipotle", "serving": "14g", "cal": 70, "protein": 0, "carbs": 1, "fat": 7, "satFat": 1, "cholesterol": 5, "sodium": 125, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "df", "spicy"] },
+        { "id": "sw-ranch", "name": "Peppercorn Ranch", "serving": "14g", "cal": 80, "protein": 0, "carbs": 1, "fat": 8, "satFat": 2, "cholesterol": 5, "sodium": 100, "fiber": 0, "sugar": 1, "tags": ["gf", "v"] },
+        { "id": "sw-garlic-aioli", "name": "Roasted Garlic Aioli", "serving": "14g", "cal": 80, "protein": 0, "carbs": 1, "fat": 9, "satFat": 2, "cholesterol": 5, "sodium": 150, "fiber": 0, "sugar": 1, "tags": ["gf", "v", "df"] },
+        { "id": "sw-mayo", "name": "Mayonnaise", "serving": "14g", "cal": 100, "protein": 0, "carbs": 0, "fat": 11, "satFat": 2, "cholesterol": 10, "sodium": 65, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "df"] }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Cookies, Soups & Sides",
+      "hint": "Optional add-ons",
+      "items": [
+        { "id": "sw-soup-chicken", "name": "Chicken Noodle Soup (8 oz)", "serving": "227g", "cal": 70, "protein": 7, "carbs": 6, "fat": 3, "satFat": 1, "cholesterol": 15, "sodium": 1160, "fiber": 0.5, "sugar": 1, "tags": ["df"] },
+        { "id": "sw-soup-broccoli", "name": "Broccoli Cheddar Soup (8 oz)", "serving": "227g", "cal": 200, "protein": 9, "carbs": 16, "fat": 13, "satFat": 8, "cholesterol": 45, "sodium": 960, "fiber": 0.5, "sugar": 7, "tags": ["v"] },
+        { "id": "sw-cookie-choc", "name": "Chocolate Chip Cookie", "serving": "45g", "cal": 210, "protein": 2, "carbs": 30, "fat": 10, "satFat": 5, "cholesterol": 10, "sodium": 120, "fiber": 0.5, "sugar": 18, "tags": ["v"] },
+        { "id": "sw-cookie-oatmeal", "name": "Oatmeal Raisin Cookie", "serving": "45g", "cal": 200, "protein": 3, "carbs": 30, "fat": 8, "satFat": 4, "cholesterol": 15, "sodium": 110, "fiber": 1, "sugar": 16, "tags": ["v"] }
+      ]
+    }
+  ]
+}

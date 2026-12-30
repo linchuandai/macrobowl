@@ -1,0 +1,141 @@
+{
+  "id": "dig",
+  "name": "DIG",
+  "color": "#4B6B3C",
+  "subtitle": "Build NYC-favorite marketplates and bowls with DIG’s official Fall 2026 Nutrition PDF (updated Nov 26, 2026).",
+  "source": {
+    "name": "DIG Nutrition Guide PDF (Fall 2026)",
+    "url": "https://storyblok.pleinaircdn.com/f/274373/ca20df3fc4/dig-nutrition-fall-2026.pdf",
+    "allergensUrl": "https://www.diginn.com/nutrition/",
+    "type": "Official PDF",
+    "updated": "Nov 26, 2026",
+    "note": "Side portions reflect single servings used in composed and build-your-own bowls from DIG’s official Fall 2026 Market Line table."
+  },
+  "disclaimer": "Source: DIG Fall 2026 Nutrition PDF (Last Updated Nov 26, 2026).",
+  "formats": [
+    { "id": "marketplate", "name": "Marketplate", "note": "Base + 2 sides + main", "autoItems": {} },
+    { "id": "bowl", "name": "BYO Bowl", "note": "Base + sides + main", "autoItems": {} },
+    { "id": "salad", "name": "Salad Base", "note": "Just a Really Good Salad", "autoItems": { "dg-salad": 1 } }
+  ],
+  "presets": [
+    {
+      "id": "dg-classic",
+      "name": "Classic Dig",
+      "tag": "Bestseller",
+      "desc": "Brown rice, charred chicken, roasted sweet potatoes, charred broccoli with lemon, garlic aioli.",
+      "format": "marketplate",
+      "items": {
+        "dg-brown-rice": 1,
+        "dg-charred-chicken": 1,
+        "dg-sweet-potatoes": 1,
+        "dg-broccoli": 1,
+        "dg-garlic-aioli": 1
+      }
+    },
+    {
+      "id": "dg-lean-steak",
+      "name": "Steak & Greens",
+      "tag": "High Protein",
+      "desc": "Just a Really Good Salad, char-grilled steak, charred broccoli, sheet tray carrots, chimichurri.",
+      "format": "salad",
+      "items": {
+        "dg-salad": 1,
+        "dg-steak": 1,
+        "dg-broccoli": 1,
+        "dg-carrots": 1,
+        "dg-chimichurri": 1
+      }
+    },
+    {
+      "id": "dg-salmon-farro",
+      "name": "Salmon & Autumn Farro",
+      "tag": "Seasonal",
+      "desc": "Autumn farro with butternut squash, wild salmon, crunchy roasted red beets, brussels with sweet chili crisp.",
+      "format": "marketplate",
+      "items": {
+        "dg-farro": 1,
+        "dg-salmon": 1,
+        "dg-beets": 1,
+        "dg-brussels": 1
+      }
+    },
+    {
+      "id": "dg-vegan",
+      "name": "Vegan Dig Classic",
+      "tag": "Vegan",
+      "desc": "Brown rice, crispy tofu, roasted sweet potatoes, charred broccoli, delicata squash with maple tahini.",
+      "format": "bowl",
+      "items": {
+        "dg-brown-rice": 1,
+        "dg-tofu": 1,
+        "dg-sweet-potatoes": 1,
+        "dg-broccoli": 1,
+        "dg-delicata": 1
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "mains",
+      "name": "Market Line Mains",
+      "hint": "Charred Chicken gives 44g protein!",
+      "items": [
+        { "id": "dg-herb-chicken", "name": "Herb Roasted Chicken", "serving": "3.3 oz", "cal": 210, "protein": 36, "carbs": 2, "fat": 6, "satFat": 1.5, "cholesterol": 95, "sodium": 620, "fiber": 0.5, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "dg-charred-chicken", "name": "Charred Chicken", "serving": "4.3 oz", "cal": 370, "protein": 44, "carbs": 1, "fat": 19, "satFat": 4.5, "cholesterol": 230, "sodium": 850, "fiber": 0.5, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "dg-hot-honey-chicken", "name": "Hot Honey Chicken", "serving": "5.3 oz", "cal": 430, "protein": 40, "carbs": 25, "fat": 20, "satFat": 4.5, "cholesterol": 230, "sodium": 1000, "fiber": 1, "sugar": 3, "tags": ["df", "spicy"] },
+        { "id": "dg-crispy-chicken", "name": "Crispy Chicken", "serving": "5.9 oz", "cal": 530, "protein": 40, "carbs": 25, "fat": 28, "satFat": 5, "cholesterol": 200, "sodium": 1090, "fiber": 1, "sugar": 3, "tags": ["df"] },
+        { "id": "dg-steak", "name": "Char-grilled Steak", "serving": "3.0 oz", "cal": 240, "protein": 34, "carbs": 0.5, "fat": 10, "satFat": 4, "cholesterol": 95, "sodium": 730, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "dg-salmon", "name": "Wild Salmon", "serving": "4.2 oz", "cal": 240, "protein": 26, "carbs": 1, "fat": 14, "satFat": 3, "cholesterol": 70, "sodium": 760, "fiber": 0, "sugar": 0, "tags": ["gf", "df"] },
+        { "id": "dg-tofu", "name": "Crispy Tofu", "serving": "4.0 oz", "cal": 240, "protein": 13, "carbs": 11, "fat": 17, "satFat": 2, "cholesterol": 0, "sodium": 770, "fiber": 2, "sugar": 1, "tags": ["gf", "v", "vg", "df"] }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Bases & Market Sides",
+      "hint": "Single BYO bowl servings from DIG’s Fall 2026 PDF",
+      "items": [
+        { "id": "dg-salad", "name": "Just a Really Good Salad", "serving": "1.5 oz", "cal": 25, "protein": 1, "carbs": 3, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 160, "fiber": 1, "sugar": 1, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-brown-rice", "name": "Brown Rice", "serving": "5.0 oz", "cal": 90, "protein": 1, "carbs": 15, "fat": 3, "satFat": 0, "cholesterol": 0, "sodium": 410, "fiber": 1, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-farro", "name": "Autumn Farro w/ Butternut Squash", "serving": "5.0 oz", "cal": 210, "protein": 8, "carbs": 39, "fat": 4, "satFat": 0, "cholesterol": 0, "sodium": 480, "fiber": 7, "sugar": 5, "tags": ["v", "vg", "df"] },
+        { "id": "dg-carrots", "name": "Sheet Tray Carrots", "serving": "4.0 oz", "cal": 110, "protein": 2, "carbs": 15, "fat": 5, "satFat": 0, "cholesterol": 0, "sodium": 400, "fiber": 5, "sugar": 6, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-broccoli", "name": "Charred Broccoli with Lemon", "serving": "4.3 oz", "cal": 130, "protein": 4, "carbs": 12, "fat": 9, "satFat": 0.5, "cholesterol": 0, "sodium": 230, "fiber": 5, "sugar": 2, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-brussels", "name": "Brussels w/ Sweet Chili Crisp", "serving": "4.3 oz", "cal": 130, "protein": 2, "carbs": 10, "fat": 9, "satFat": 1, "cholesterol": 0, "sodium": 430, "fiber": 3, "sugar": 5, "tags": ["v", "vg", "df", "spicy"] },
+        { "id": "dg-kale-caesar", "name": "Cashew Kale Caesar", "serving": "2.7 oz", "cal": 150, "protein": 4, "carbs": 10, "fat": 13, "satFat": 1.5, "cholesterol": 0, "sodium": 400, "fiber": 2, "sugar": 3, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-apples", "name": "Hudson Valley Apples w/ Chai Yogurt", "serving": "5.0 oz", "cal": 150, "protein": 3, "carbs": 25, "fat": 6, "satFat": 0.5, "cholesterol": 0, "sodium": 90, "fiber": 4, "sugar": 19, "tags": ["gf", "v"] },
+        { "id": "dg-delicata", "name": "Delicata Squash w/ Maple Tahini", "serving": "5.0 oz", "cal": 160, "protein": 3, "carbs": 20, "fat": 11, "satFat": 0, "cholesterol": 0, "sodium": 460, "fiber": 6, "sugar": 8, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-beets", "name": "Crunchy Roasted Red Beets", "serving": "5.0 oz", "cal": 160, "protein": 4, "carbs": 27, "fat": 6, "satFat": 0.5, "cholesterol": 0, "sodium": 280, "fiber": 4, "sugar": 19, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-lentil-salad", "name": "Lentil & Chickpea Salad w/ Feta", "serving": "5.2 oz", "cal": 220, "protein": 9, "carbs": 29, "fat": 11, "satFat": 2.5, "cholesterol": 10, "sodium": 910, "fiber": 8, "sugar": 9, "tags": ["gf", "v"] },
+        { "id": "dg-sweet-potatoes", "name": "Roasted Sweet Potatoes", "serving": "6.0 oz", "cal": 310, "protein": 5, "carbs": 46, "fat": 12, "satFat": 1, "cholesterol": 0, "sodium": 380, "fiber": 7, "sugar": 14, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-mac-cheese", "name": "Jasper Hill Mac & Cheese", "serving": "6.0 oz", "cal": 310, "protein": 12, "carbs": 24, "fat": 19, "satFat": 9, "cholesterol": 45, "sodium": 670, "fiber": 3, "sugar": 4, "tags": ["v"] },
+        { "id": "dg-mashed", "name": "Yukon Mashed Potatoes (Garlic & Parm)", "serving": "6.5 oz", "cal": 390, "protein": 7, "carbs": 29, "fat": 23, "satFat": 13, "cholesterol": 70, "sodium": 640, "fiber": 3, "sugar": 2, "tags": ["gf", "v"] }
+      ]
+    },
+    {
+      "id": "sauces",
+      "name": "Sauces",
+      "hint": "Chimichurri and Gravy are the lightest",
+      "items": [
+        { "id": "dg-sriracha", "name": "Sriracha", "serving": "0.8 oz", "cal": 15, "protein": 0, "carbs": 2, "fat": 0.5, "satFat": 0, "cholesterol": 0, "sodium": 330, "fiber": 0, "sugar": 2, "tags": ["gf", "v", "vg", "df", "spicy"] },
+        { "id": "dg-gravy", "name": "Gravy", "serving": "1.0 oz", "cal": 15, "protein": 0, "carbs": 2, "fat": 1, "satFat": 0, "cholesterol": 0, "sodium": 85, "fiber": 0, "sugar": 0, "tags": ["v"] },
+        { "id": "dg-chimichurri", "name": "Chimichurri", "serving": "0.5 oz", "cal": 35, "protein": 0, "carbs": 1, "fat": 3.5, "satFat": 0, "cholesterol": 0, "sodium": 60, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-hot-honey", "name": "Hot Honey", "serving": "0.8 oz", "cal": 40, "protein": 0, "carbs": 10, "fat": 0, "satFat": 0, "cholesterol": 0, "sodium": 95, "fiber": 0, "sugar": 9, "tags": ["gf", "v", "df", "spicy"] },
+        { "id": "dg-pesto", "name": "Pesto", "serving": "0.8 oz", "cal": 60, "protein": 0, "carbs": 0.5, "fat": 6, "satFat": 0.5, "cholesterol": 0, "sodium": 125, "fiber": 0, "sugar": 0, "tags": ["gf", "v"] },
+        { "id": "dg-garlic-aioli", "name": "Garlic Aioli", "serving": "0.8 oz", "cal": 70, "protein": 0, "carbs": 0.5, "fat": 8, "satFat": 1, "cholesterol": 0, "sodium": 125, "fiber": 0, "sugar": 0, "tags": ["gf", "v", "df"] },
+        { "id": "dg-chili-crisp", "name": "Mr. Bing Chili Crisp", "serving": "1.0 oz", "cal": 130, "protein": 0.5, "carbs": 8, "fat": 10, "satFat": 1, "cholesterol": 0, "sodium": 300, "fiber": 1, "sugar": 7, "tags": ["v", "vg", "df", "spicy"] }
+      ]
+    },
+    {
+      "id": "extras",
+      "name": "Extras & Desserts",
+      "hint": "Bread, avocado & sweets",
+      "items": [
+        { "id": "dg-avocado", "name": "Avocado w/ Olive Oil & Maldon Salt", "serving": "2.2 oz", "cal": 140, "protein": 1, "carbs": 6, "fat": 13, "satFat": 2, "cholesterol": 0, "sodium": 550, "fiber": 5, "sugar": 0, "tags": ["gf", "v", "vg", "df"] },
+        { "id": "dg-brioche", "name": "Brioche Cheddar Pullapart", "serving": "1.6 oz", "cal": 170, "protein": 6, "carbs": 23, "fat": 7, "satFat": 4, "cholesterol": 20, "sodium": 280, "fiber": 1, "sugar": 5, "tags": ["v"] },
+        { "id": "dg-focaccia", "name": "Focaccia", "serving": "5.0 oz", "cal": 350, "protein": 9, "carbs": 57, "fat": 9, "satFat": 1.5, "cholesterol": 0, "sodium": 800, "fiber": 2, "sugar": 2, "tags": ["v", "vg", "df"] },
+        { "id": "dg-brownie", "name": "Flourless Brownie", "serving": "2.6 oz", "cal": 300, "protein": 4, "carbs": 44, "fat": 14, "satFat": 7, "cholesterol": 70, "sodium": 470, "fiber": 3, "sugar": 36, "tags": ["gf", "v"] },
+        { "id": "dg-choc-cookie", "name": "Chocolate Chip Cookie", "serving": "2.7 oz", "cal": 340, "protein": 4, "carbs": 43, "fat": 19, "satFat": 12, "cholesterol": 55, "sodium": 390, "fiber": 0.5, "sugar": 27, "tags": ["v"] },
+        { "id": "dg-caramel-cookie", "name": "Salted Caramel Cookie", "serving": "3.0 oz", "cal": 380, "protein": 3, "carbs": 54, "fat": 17, "satFat": 8, "cholesterol": 25, "sodium": 350, "fiber": 0, "sugar": 33, "tags": ["v"] }
+      ]
+    }
+  ]
+}

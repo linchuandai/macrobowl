@@ -1,0 +1,17 @@
+{
+  "name": "macrobowl-nutrition-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Fast-casual nutrition calculator for Chipotle, Sweetgreen, Just Salad, CAVA, Chopt, Subway, and DIG. Static build ready for GitHub Pages.",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0"
+  }
+}
